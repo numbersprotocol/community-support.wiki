@@ -1,8 +1,8 @@
 Welcome to the Numbers Protocol wiki!
 
-## Introducing Numbers
+## About
 
-### About Numbers Protocol
+### Numbers Protocol
 
 * [Anything you want to know about Numbers (I)](https://medium.com/numbers-protocol/anything-you-want-to-know-about-numbers-protocol-part-i-63ddff015ac2) Oct 28, 2021
 * [What is Numbers Protocol and our vision?](https://www.numbersprotocol.io/blog/make-changes-and-bring-trust-to-digital-media-with-numbers-protocol) Oct 08, 2021 
