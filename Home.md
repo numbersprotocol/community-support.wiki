@@ -1,1 +1,28 @@
-Welcome to the community-support wiki!
+Welcome to the Numbers Protocol wiki!
+
+There are four main pages you will see in this Wiki:
+
+* Blogs: 
+  * Description: A collection of official blog posts.
+  * Target audience: Community members who are new to Numbers and want to learn more about us.
+  * What you can expect: Articles to explain what's the vision of Numbers, problems we care about, use cases and the basic introduction of products.
+  * Ideal for: If you are new to Numbers and do not have a technical background.
+
+* Tech Articles:
+  * Description: A collection of tech articles.
+  * Target audience: Developers who are interested in learning the overview of the technologies we use.
+  * What you can expect: High-level articles to share technologies we used in the project. 
+  * Ideal for: If you are new to the technologies used in the Numbers Protocol and what to have a quick recap.
+
+* Product Design:
+  * Description: Protocol and product design with architecture. 
+  * Target audience: Community members who are eager to learn more details about Numbers Protocol and its products.
+  * What you can expect: Architecture charts and design concepts.
+  * Ideal for: If you are familiar with Numbers and want to know deeper.
+
+* Developers:
+  * Description: Developer guides.
+  * Target audience: Developers who believe in the authentic-media future and want to contribute.
+  * What you can expect: READMEs and developer guides.
+  * Ideal for: Developers who hate bullshits and just want to know how to do it.
+  
