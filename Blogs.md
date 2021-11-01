@@ -43,6 +43,7 @@ Welcome to the Numbers Protocol wiki!
 
 ### Use Cases
 
+* [Starling 78 Days](https://www.starlinglab.org/image-authentication/) External blog
 * [How can True Photos help eCommerce?](https://medium.com/numbers-protocol/blog-post-4-how-can-true-photos-help-ecommerce-81850ec93dce) Feb 25, 2021
 
 ## Tech Articles
