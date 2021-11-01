@@ -1,10 +1,12 @@
 Welcome to the Numbers Protocol wiki!
 
-## Introduction
+## Introducing Numbers
 
 ### About Numbers Protocol
 
+* [Anything you want to know about Numbers (I)](https://medium.com/numbers-protocol/anything-you-want-to-know-about-numbers-protocol-part-i-63ddff015ac2) Oct 28, 2021
 * [What is Numbers Protocol and our vision?](https://www.numbersprotocol.io/blog/make-changes-and-bring-trust-to-digital-media-with-numbers-protocol) Oct 08, 2021 
+* [How to Claim Assets with Numbers Protocol?](https://medium.com/numbers-protocol/how-to-claim-copyright-with-numbers-protocol-c114e497f574) Sep 24, 2021
 * [Goal of decentralized photo network](https://medium.com/numbers-protocol/understanding-the-goals-of-numbers-authentic-media-network-39915b6c4ea9) Jun 16, 2021
 * [Enhancing NFTs with Capture](https://medium.com/numbers-protocol/blog-post-5-enhancing-nfts-with-capture-a82fdb61bc4b) Mar 5, 2021
 * [What do we define A Capture](https://medium.com/numbers-protocol/blog-post-3-what-is-a-capture-266edacab493) Feb 18, 2021
@@ -12,6 +14,7 @@ Welcome to the Numbers Protocol wiki!
 
 ### Problems We Care
 
+* [Legitimizing NFT — Finding Context of Creator](https://medium.com/numbers-protocol/legitimizing-nft-finding-context-of-creator-48da6132553d) Sep 8, 2021
 * [NFT Authenticity Problems](https://medium.com/numbers-protocol/blog-post-7-addressing-nft-authenticity-problems-with-capture-app-330cf6905b25) Mar 18, 2021
 * [Why is it so hard to control the spread of fake news ?](https://medium.com/numbers-protocol/why-is-it-so-hard-to-control-the-spread-of-fake-news-d68d5666f664) Sep 12, 2019
 * [Fake photos of Amazon fire go viral. How much can we trust the media?](https://medium.com/numbers-protocol/fake-photos-of-amazon-fire-going-viral-how-much-can-we-trust-the-media-e6750b4a826c) Sep 05, 2019
@@ -20,6 +23,8 @@ Welcome to the Numbers Protocol wiki!
 
 #### Capture App
 
+* [Establishing Copyright on Creation](https://medium.com/numbers-protocol/establishing-copyright-on-creation-with-capture-app-65471c09e4e5) Sep 16, 2021
+* [One-Click Solution to Creating NFT Photos](https://medium.com/numbers-protocol/one-click-solution-to-creating-nft-photos-aca294ec93ac) Aug 23, 2021
 * [Capture App Updates](https://medium.com/numbers-protocol/blog-post-9-capture-app-update-d9c4fd32f7e3) Apr 29, 2021
 * [Where Capture App Fits in the Digital Asset Landscape](https://medium.com/numbers-protocol/blog-post-8-where-capture-app-fits-in-the-digital-asset-landscape-ed35812fed14) Mar 24, 2021
 * [Share photos in Capture App](https://medium.com/numbers-protocol/blog-post-2-how-are-photos-shared-with-capture-app-28ef4634f9c5) Feb 10, 2021
@@ -59,3 +64,10 @@ Welcome to the Numbers Protocol wiki!
 * [Beginners Guide To FileCoin (macOS)](https://medium.com/numbers-protocol/beginners-guide-to-filecoin-macos-293bd787e608?source=---------5-----------------------) Sep 25, 2020
 * [Understanding Filecoin/IPFS](https://medium.com/numbers-protocol/understanding-ipfs-filecoin-cc4b795db038) Jul 30. 2020
 * [Power Gate Basic tutorial](https://medium.com/numbers-protocol/powergate-basics-tutorial-f95def8a8818) Jul 30, 2020
+
+## News
+
+* [SEED SHO on DAO Maker on November 10th](https://medium.com/numbers-protocol/numbers-launch-seed-sho-on-dao-maker-on-november-10th-96d2b4bc43af) Oct 28, 2021
+* [A Piece of Giving : Van Ness Wu NFT](https://medium.com/numbers-protocol/a-piece-of-giving-van-ness-wu-nft-to-drop-on-captureclub-9596f2b014bb) Jun 6, 2021
+* [CaptureClub Launch Recap](https://medium.com/numbers-protocol/captureclub-launch-recap-d4892a19061) May 6, 2021
+* [Meet Numbers At MyData 2019 In Helsinki](https://medium.com/numbers-protocol/meet-numbers-at-mydata-2019-c3bbb8a8b03f) Sep 20, 2020
