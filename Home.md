@@ -2,7 +2,7 @@ Welcome to the Numbers Protocol wiki!
 
 There are 5 main pages you will see in this Wiki:
 
-* Blogs: 
+* Overview: 
   * Description: A collection of official blog posts.
   * Target audience: Community members who are new to Numbers and want to learn more about us.
   * What you can expect: Articles to explain what's the vision of Numbers, problems we care about, use cases and the basic introduction of products.
