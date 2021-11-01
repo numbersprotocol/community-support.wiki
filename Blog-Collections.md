@@ -1,6 +1,6 @@
 Welcome to the Numbers Protocol wiki!
 
-## Blog 
+## Introduction
 
 ### About Numbers Protocol
 
