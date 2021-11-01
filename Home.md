@@ -8,11 +8,11 @@ There are 5 main pages you will see in this Wiki:
   * What you can expect: Articles to explain what's the vision of Numbers, problems we care about, use cases and the basic introduction of products.
   * Ideal for: If you are new to Numbers and do not have a technical background.
 
-* Tech Articles:
-  * Description: A collection of tech articles.
-  * Target audience: Developers who are interested in learning the overview of the technologies we use.
-  * What you can expect: High-level articles to share technologies we used in the project. 
-  * Ideal for: If you are new to the technologies used in the Numbers Protocol and what to have a quick recap.
+* Principles, Standards & Key Technologies
+  * Description: Policy and the standards followed in Numbers Protocol.
+  * Target audience: Everyone.
+  * What you can expect: Overview of policies and the standards followed by Numbers Protocol.
+  * Ideal for: Everyone.
 
 * Product Design:
   * Description: Protocol and product design with architecture. 
@@ -20,14 +20,15 @@ There are 5 main pages you will see in this Wiki:
   * What you can expect: Architecture charts and design concepts.
   * Ideal for: If you are familiar with Numbers and want to know deeper.
 
+* Tech Articles:
+  * Description: A collection of tech articles.
+  * Target audience: Developers who are interested in learning the overview of the technologies we use.
+  * What you can expect: High-level articles to share technologies we used in the project. 
+  * Ideal for: If you are new to the technologies used in the Numbers Protocol and what to have a quick recap.
+
 * Developers:
   * Description: Developer guides.
   * Target audience: Developers who believe in the authentic-media future and want to contribute.
   * What you can expect: READMEs and developer guides.
   * Ideal for: Developers who hate bullshits and just want to know how to do it.
   
-* Principles:
-  * Description: Policy and the standards followed in Numbers Protocol.
-  * Target audience: Everyone.
-  * What you can expect: Overview of policies and the standards followed by Numbers Protocol.
-  * Ideal for: Everyone.
