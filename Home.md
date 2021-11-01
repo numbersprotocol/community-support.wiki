@@ -8,7 +8,7 @@ There are 5 main pages you will see in this Wiki:
   * What you can expect: Articles to explain what's the vision of Numbers, problems we care about, use cases and the basic introduction of products.
   * Ideal for: If you are new to Numbers and do not have a technical background.
 
-* Principles, Standards & Key Technologies
+* Principles & Standards:
   * Description: Policy and the standards followed in Numbers Protocol.
   * Target audience: Everyone.
   * What you can expect: Overview of policies and the standards followed by Numbers Protocol.
@@ -32,3 +32,8 @@ There are 5 main pages you will see in this Wiki:
   * What you can expect: READMEs and developer guides.
   * Ideal for: Developers who hate bullshits and just want to know how to do it.
   
+* NUM Token:
+  * Description: Details of NUM tokens including the specification and tokenomics.
+  * Target audience: Network users who hold or plan to hold NUM tokens.
+  * What you can expect: Learn more about NUM tokens.
+  * Ideal for: People who have questions about NUM tokens.
