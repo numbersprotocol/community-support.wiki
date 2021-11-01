@@ -1,6 +1,6 @@
 Welcome to the Numbers Protocol wiki!
 
-There are four main pages you will see in this Wiki:
+There are 5 main pages you will see in this Wiki:
 
 * Blogs: 
   * Description: A collection of official blog posts.
@@ -26,3 +26,8 @@ There are four main pages you will see in this Wiki:
   * What you can expect: READMEs and developer guides.
   * Ideal for: Developers who hate bullshits and just want to know how to do it.
   
+* Principles:
+  * Description: Policy and the standards followed in Numbers Protocol.
+  * Target audience: Everyone.
+  * What you can expect: Overview of policies and the standards followed by Numbers Protocol.
+  * Ideal for: Everyone.
