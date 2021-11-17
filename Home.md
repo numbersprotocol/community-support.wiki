@@ -1,6 +1,6 @@
 Welcome to the Numbers Protocol wiki!
 
-There are 5 main pages you will see in this Wiki:
+There are several main sections you will see in this Wiki:
 
 * Overview: 
   * Description: A collection of official blog posts.
