@@ -135,7 +135,7 @@ CAPTCH-A NFT can be acquired in two ways. The first is through the pre-listing c
 
 | Staking Period | CAPTCH-A Reward | Privileges |
 | :-------------- | :--------------- | :---------- |
-| 14 days        | Gray CAPTCH-A   | Official member of Numbers Network, Can participate in Governance if CAPTCH-A is activated (stake NUM for designated period leading up to vote) |
+| 14 days        | Gray  CAPTCH-A   | Official member of Numbers Network, Can participate in Governance if CAPTCH-A is activated (stake NUM for designated period leading up to vote) |
 | 30 days        | White CAPTCH-A  | Governance Weight: 2, Terms: Need to continuously stake to maintain WHITE form. If unstaked at any point it will downgrade to Gray CAPTCH-A. |
 | 60 days        | Black CAPTCH-A  | Governance Weight: 3, Terms: Terms: Need to continuously stake to maintain BLACK form. If unstaked at any point it will downgrade to Gray CAPTCH-A. |
 
