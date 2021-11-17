@@ -37,3 +37,9 @@ There are several main sections you will see in this Wiki:
   * Target audience: Network users who hold or plan to hold NUM tokens.
   * What you can expect: Learn more about NUM tokens.
   * Ideal for: People who have questions about NUM tokens.
+
+* Governance & Community Review
+  * Description: Policy, rules of community review and status of articles under review
+  * Target audience: NUM token holders who want to participate the governance and build policy of the network together
+  * What you can expect: Find how to participate the governance of Numbers Protocol and provide feedback in the community review.
+  * Ideal for: People who want to build the network together with us.
