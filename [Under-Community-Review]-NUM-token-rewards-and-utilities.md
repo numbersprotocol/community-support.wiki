@@ -134,7 +134,7 @@ This governance format can be interpreted in the following ways:
 CAPTCH-A NFT can be acquired in two ways. The first is through the pre-listing campaign that took place in early November 202 (Note: CAPTCH-A burned as a part of this event no longer exists in the Numbers network and will have to be reacquired in the second way). The second way to acquire CAPTCH-A is through staking. Holders of NUM can stake 2000 tokens for a period of at least 14 days to acquire a CAPTCH-A. Those who stake NUM continuously for longer periods can upgrade their CAPTCH-A (to visually represent network loyalty) to BLACK and WHITE forms and likewise increase their voting power. See the following chart for CAPTCH-A staking breakdown:
 
 | Staking Period | CAPTCH-A Reward | Privileges |
-| -------------- | --------------- | ---------- |
+| :-------------- | :--------------- | :---------- |
 | 14 days        | Gray CAPTCH-A   | Official member of Numbers Network, Can participate in Governance if CAPTCH-A is activated (stake NUM for designated period leading up to vote) |
 | 30 days        | White CAPTCH-A  | Governance Weight: 2, Terms: Need to continuously stake to maintain WHITE form. If unstaked at any point it will downgrade to Gray CAPTCH-A. |
 | 60 days        | Black CAPTCH-A  | Governance Weight: 3, Terms: Terms: Need to continuously stake to maintain BLACK form. If unstaked at any point it will downgrade to Gray CAPTCH-A. |
