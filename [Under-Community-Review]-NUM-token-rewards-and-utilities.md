@@ -123,7 +123,7 @@ The final stage is the governance vote. The community will vote on the community
 
 ### _How to participate in Governance?_
 
-Phase 1, 2, 3 are open to all community members to participate. This means that everyone can offer up their opinions and join the discussion. Phase 4 will be locked behind staking and possession of an “active” CAPTCH-A. This means only those who have acquired a CAPTCH-A NFT and stake NUM tokens for a period of time leading up to the governance vote.
+Phase 1, 2, 3 are open to all community members to participate. This means that everyone can offer up their opinions and join the discussion. Phase 4 will be locked behind staking and possession of an “active” CAPTCH-A. This means only those who have acquired a CAPTCH-A NFT and stake NUM tokens for a period of time leading up to the governance vote can participate in Phase 4 (the actual vote).
 
 This governance format can be interpreted in the following ways:
 
@@ -131,7 +131,7 @@ This governance format can be interpreted in the following ways:
 
 2) _Staking to Activate CAPTCH-A:_ Demonstrating you are an active member in order to receive a ticket for a specific governance call.
 
-CAPTCH-A NFT can be acquired in two ways. The first is through the pre-listing campaign that took place in early November 202 (Note: CAPTCH-A burned as a part of this event no longer exists in the Numbers network and will have to be reacquired in the second way). The second way to acquire CAPTCH-A is through staking. Holders of NUM can stake 2000 tokens for a period of at least 14 days to acquire a CAPTCH-A. Those who stake NUM continuously for longer periods can upgrade their CAPTCH-A (to visually represent network loyalty) to BLACK and WHITE forms and likewise increase their voting power. See the following chart for CAPTCH-A staking breakdown:
+CAPTCH-A NFT can be acquired in two ways. The first is through the pre-listing campaign that took place in early November 2020 (Note: CAPTCH-A burned as a part of this event no longer exists in the Numbers network and will have to be reacquired in the second way). The second way to acquire CAPTCH-A is through staking. Holders of NUM can stake 2000 tokens for a period of at least 14 days to acquire a CAPTCH-A. Those who stake NUM continuously for longer periods can upgrade their CAPTCH-A (to visually represent network loyalty) to BLACK and WHITE forms and likewise increase their voting power. See the following chart for CAPTCH-A staking breakdown:
 
 | Staking Period | CAPTCH-A Reward | Privileges |
 | :-------------- | :--------------- | :---------- |
