@@ -1,3 +1,5 @@
+If you have any comments/suggestions to this the token reward and utilities, please leave them [here](https://github.com/numbersprotocol/community-support/issues/1)
+
 ## Overview
 
 NUM is the native protocol token for the Numbers Protocol Decentralized Photo Network. As a utility token, NUM holders can utilize the token to pay for services within the network. These services, which we refer to as Network Actions, include asset registration, listing onto network marketplaces, and storage onto more robust forms of decentralized storage. As the Numbers ecosystem develops, the number of Network Actions will increase and stretch into other areas such as social media, news, gaming and entertainment.
