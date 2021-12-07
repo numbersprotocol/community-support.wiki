@@ -143,4 +143,6 @@ CAPTCH-A NFT can be acquired in two ways. The first is through the pre-listing c
 
 ### _Metaverse Governance Voting_
 
-In the future CAPTCH-A will be the primary avatar of the Numbers Metaverse. We may develop internally, leverage the community, or work with a game company to create a software to allow community members to join governance calls with CAPTCH-A as their avatar. Stay tuned for more details. 
+In the future CAPTCH-A will be the primary avatar of the Numbers Metaverse. We may develop internally, leverage the community, or work with a game company to create a software to allow community members to join governance calls with CAPTCH-A as their avatar. Stay tuned for more details.
+
+If you have any comments/suggestions to this the token reward and utilities, please leave them [here](https://github.com/numbersprotocol/community-support/issues/1) 
