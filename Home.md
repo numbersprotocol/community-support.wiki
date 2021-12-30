@@ -1,5 +1,9 @@
 Welcome to the Numbers Protocol wiki!
 
+Numbers Protocol is a decentralized photo network that combines the latest in web3.0 and content provenance technology to address core issues in the digital media space; namely ownership, copyright, provenance, ecosystem and accessibility. The foundation of our network is our Capture, Seal, Trace protocol which turns ordinary raw images into "Captures", multilayered information containers with embedded context, creator, owner and sealed blockchain record.
+
+In Numbers, we believe everyone is a single number. A single number may mean nothing by itself, but together we become powerful and can make changes. 
+
 There are several main sections you will see in this Wiki:
 
 * Overview: 
