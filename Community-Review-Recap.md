@@ -8,31 +8,38 @@
 | **# of Participants** | 18 |
 | Community Member with most Comments | Cryptoguy86 |
 
+### Summary of Proposal and Proposed Timeline
+
+| Proposal Index |  Proposal | DAO Proposal Required? | 2022 Q3/Q4 | 2023 Q1/Q2 | 2023 Q3/Q4 |
+| :--------  | :------------ |
+| CV-002-A | Create more visual content | v | | |
+
+
 ### Topics Covered:
 
 * **Pebble CAPTCH-A**
 
-“Second thing, to get pebble it's must to burn 2000 NUM, but I feel it's not worth to burn 2000 NUM and to get only to attend the meeting, and other one will keep the 2000 NUM and wait for the market to go up and will gain the new price of the market and cash it out with 10X for example. So pebble has to have different benefits plus governance meeting.” – Crytoguy86
+“Second thing, to get pebble it's must to burn 2000 NUM, but I feel it's not worth to burn 2000 NUM and to get only to attend the meeting, and other one will keep the 2000 NUM and wait for the market to go up and will gain the new price of the market and cash it out with 10X for example. So pebble has to have different benefits plus governance meeting.” – Crytoguy86 (CV-002-E)
 
-“Owning Pebble is not very incentive, especially that it can be acquired only by burning tokens but it gives no voting power. There could be some more perks encouraging ppl to acquire it. Maybe there could be some time limited campaigns allowing to acquire Pebble also by staking not by burning tokens.” – AniaBeg
+“Owning Pebble is not very incentive, especially that it can be acquired only by burning tokens but it gives no voting power. There could be some more perks encouraging ppl to acquire it. Maybe there could be some time limited campaigns allowing to acquire Pebble also by staking not by burning tokens.” – AniaBeg (CV-002-E)
 
 * **Burning $NUM to vote**
 
-“I believe an additional method of increasing the voting power of the CAPTCH-A NFT which can be explored is staking NUM for a longer period to have more voting rights or voting power if you are a CAPTCH-A holder. For example, the method of voting requires the burning of $NUM tokens (i.e., 1 $NUM = 1 vote power, 9 $NUM = 3 vote power). Another additional option which can be explored is to vote by staking NUM for a period of time. I will be using a random figure, but this can be done, say, by staking above 1000NUM for 360 days for 10 vote power or staking 1000NUM for 180 days to get 5 vote power. So. It can follow these mechanics for CAPTCH-A holders to increase their voting power. Stake 1000NUM for 90 days to get 10 voting power. Stake 10000NUM for 90 days to get 100 voting power. Stake 1000NUM for 180 days to get 20 voting power. Stake 10000NUM for 180 days to get 200 voting power. Stake 1000NUM for 360 days to get 40 voting power. Stake 10000NUM for 360 days to get 400 voting power. If the team decides to implement this, I believe the 90-day, 180-day, and 360-day staking periods should be used as the baseline. Staking amount and voting power can be changed based on what the team considers to be fair play.” – AkDefi
+“I believe an additional method of increasing the voting power of the CAPTCH-A NFT which can be explored is staking NUM for a longer period to have more voting rights or voting power if you are a CAPTCH-A holder. For example, the method of voting requires the burning of $NUM tokens (i.e., 1 $NUM = 1 vote power, 9 $NUM = 3 vote power). Another additional option which can be explored is to vote by staking NUM for a period of time. I will be using a random figure, but this can be done, say, by staking above 1000NUM for 360 days for 10 vote power or staking 1000NUM for 180 days to get 5 vote power. So. It can follow these mechanics for CAPTCH-A holders to increase their voting power. Stake 1000NUM for 90 days to get 10 voting power. Stake 10000NUM for 90 days to get 100 voting power. Stake 1000NUM for 180 days to get 20 voting power. Stake 10000NUM for 180 days to get 200 voting power. Stake 1000NUM for 360 days to get 40 voting power. Stake 10000NUM for 360 days to get 400 voting power. If the team decides to implement this, I believe the 90-day, 180-day, and 360-day staking periods should be used as the baseline. Staking amount and voting power can be changed based on what the team considers to be fair play.” – AkDefi (CV-002-F)
 
 “+voting power should be taken into consideration.” – arpana2628
 
 * **Burning $NUM to propose**
 
-“The idea of burning 5000 NUM if the proposal doesn't pass is a little daunting. In bear market, when the token price is low, it doesn't seem that bad, but probably many people will make some calculations in their minds and look at it from the higher price point of view. And in such situation burning 5000 NUM isn't so encouraging. Maybe as it was mentioned above, some vesting for the tokens if the proposal doesn't pass could be a better solution.” – AniaBeg
+“The idea of burning 5000 NUM if the proposal doesn't pass is a little daunting. In bear market, when the token price is low, it doesn't seem that bad, but probably many people will make some calculations in their minds and look at it from the higher price point of view. And in such situation burning 5000 NUM isn't so encouraging. Maybe as it was mentioned above, some vesting for the tokens if the proposal doesn't pass could be a better solution.” – AniaBeg (CV-002-C)
 
-“As i saw on the post it says that the proposer needs to stake 5000 $NUM to propose. But if the proposal fails then the 5000 num will be burnt .This can minimize our proposals due to the risk that if proposal fails the 5000 num burnt So i suggest team to modify the rule that if proposal fails then also that num will be refunded but this time as vesting for 6-8 months ✅ so that it boosts NFT holders to propose . And if the proposal passes introduce some rewards then with that 5000num refunded” – daredevil8871
+“As i saw on the post it says that the proposer needs to stake 5000 $NUM to propose. But if the proposal fails then the 5000 num will be burnt .This can minimize our proposals due to the risk that if proposal fails the 5000 num burnt So i suggest team to modify the rule that if proposal fails then also that num will be refunded but this time as vesting for 6-8 months ✅ so that it boosts NFT holders to propose . And if the proposal passes introduce some rewards then with that 5000num refunded” – daredevil8871 (CV-002-C)
 
-“when making proposals the owner of the Rose, Sky, and night must stake 5000 NuM if it passes the num will be refund plus EXTRA percentage on top, to motivate the members to propose and cuz there is risk of the proposal on the contrary will burnt. So no benefit of propose things and it's more risk than benefit. It should be rewarded as percentage extra num when will be refunded.” – Cryptoguy86
+“when making proposals the owner of the Rose, Sky, and night must stake 5000 NuM if it passes the num will be refund plus EXTRA percentage on top, to motivate the members to propose and cuz there is risk of the proposal on the contrary will burnt. So no benefit of propose things and it's more risk than benefit. It should be rewarded as percentage extra num when will be refunded.” – Cryptoguy86 (CV-002-D)
 
 * **Incorporating $NUM staking with Numbers DAO**
 
-“I suggest to do staking instead of burning of num tokens.” – lamrd001
+“I suggest to do staking instead of burning of num tokens.” – lamrd001 (CV-002-C)
 
 * **40% DAO powered set as team reserved**
 
@@ -40,11 +47,11 @@
 
 * **Adding additional incentives for CAPTCH-A and DAO participation**
 
-“Would it be possible to provide some perks to make holding CAPTCH-A NFTs more attractive something like allowing a limited amount of free minting and listing of Captures on the NFT marketplace using network actions.” – Lasheron
+“Would it be possible to provide some perks to make holding CAPTCH-A NFTs more attractive something like allowing a limited amount of free minting and listing of Captures on the NFT marketplace using network actions.” – Lasheron (CV-002-G)
 
 * **Request for additional resources**
 
-“The general idea of CAPTCHA NFT is great, although it may seem a little complicated for some people (comparing with other projects, where ppl can just vote "yes" or "no", the whole captcha process may look quite difficult and confusing). I would suggest making some visual/video materials describing and promoting captchas - why they are useful, how to use them etc and repetitively posting it on social medias to get community members (especially the new ones) familiar with the topic and advantages of having the captcha.” – AniaBeg
+“The general idea of CAPTCHA NFT is great, although it may seem a little complicated for some people (comparing with other projects, where ppl can just vote "yes" or "no", the whole captcha process may look quite difficult and confusing). I would suggest making some visual/video materials describing and promoting captchas - why they are useful, how to use them etc and repetitively posting it on social medias to get community members (especially the new ones) familiar with the topic and advantages of having the captcha.” – AniaBeg (CV-002-A)
 
 ### Response from Numbers Protocol
 
