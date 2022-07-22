@@ -11,7 +11,7 @@
 ### Summary of Proposal and Proposed Timeline
 
 | Proposal Index |  Proposal | DAO Proposal Required? | 2022 Q3/Q4 | 2023 Q1/Q2 | 2023 Q3/Q4 |
-| :--------  | :------------ |
+| :--------  | :------------ | | | | |
 | CV-002-A | Create more visual content | v | | |
 
 
