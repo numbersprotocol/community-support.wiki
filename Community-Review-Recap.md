@@ -15,7 +15,7 @@
 | :--------      | :------------ | :------------ | :------------ |  :------------ | :------------ |   
 | CV-002-A       | Create more visual content | N         | v          |            |            | 
 | CV-002-B       | Provide additional perks for CAPTCH-A owners | Y         |          |v            |            | 
-| CV-002-C       | Vesting instead of burn for proposal deposit if not passed | Y         |          |v            |            | 
+| CV-002-C       | Vesting instead of burning the proposal deposit if not passed | Y         |          |v            |            | 
 | CV-002-D       | Reward the member whose proposal is passed | Y         |          |v            |            |
 | CV-002-E       | Stake to win Pebble | Y         |          |            |v            |
 | CV-002-F       | Stake to acquire DAO power | Y         |          |            |v            |
