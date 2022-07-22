@@ -10,10 +10,16 @@
 
 ### Summary of Proposal and Proposed Timeline
 
-| Proposal Index |  Proposal | DAO Proposal Required? | 2022 Q3/Q4 | 2023 Q1/Q2 | 2023 Q3/Q4 |
-| :--------  | :------------ | | | | |
-| CV-002-A | Create more visual content | v | | |
 
+| Proposal Index |  Proposal     | DAO Proposal Required? | 2022 Q3/Q4 | 2023 Q1/Q2 | 2023 Q3/Q4 |
+| :--------      | :------------ | :------------ | :------------ |  :------------ | :------------ |   
+| CV-002-A       | Create more visual content | N         | v          |            |            | 
+| CV-002-B       | Provide additional perks for CAPTCH-A owners | Y         |          |v            |            | 
+| CV-002-C       | Vesting instead of burn for proposal deposit if not passed | Y         |          |v            |            | 
+| CV-002-D       | Reward the member whose proposal is passed | Y         |          |v            |            |
+| CV-002-E       | Stake to win Pebble | Y         |          |            |v            |
+| CV-002-F       | Stake to acquire DAO power | Y         |          |            |v            |
+| CV-002-G       | Team token/CAPTCH-A rules and distribution update | Y         |  v        |            |            |
 
 ### Topics Covered:
 
@@ -55,7 +61,7 @@
 
 ### Response from Numbers Protocol
 
-It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for our first community review.
+It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for our first community review. The corresponding proposal index and timeline can be found in the summary table. For member quality (such as how to acquire CAPTCH-A) and proposal-related topics, we suggest running the DAO meetings, collect feedback then continuously improve the rules with the future DAO members.
 
 * **Regarding Pebble CAPTCH-A**
 
