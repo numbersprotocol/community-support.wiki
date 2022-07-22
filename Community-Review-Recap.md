@@ -6,13 +6,13 @@
 | **# of Comments** | 32 |
 | :--------  | :------------ |
 | **# of Participants** | 18 |
-| Community Member with most Comments | Cryptoguy84 |
+| Community Member with most Comments | Cryptoguy86 |
 
 ### Topics Covered:
 
 * **Pebble CAPTCH-A**
 
-“Second thing, to get pebble it's must to burn 2000 NUM, but I feel it's not worth to burn 2000 NUM and to get only to attend the meeting, and other one will keep the 2000 NUM and wait for the market to go up and will gain the new price of the market and cash it out with 10X for example. So pebble has to have different benefits plus governance meeting.” – Crytoguy84
+“Second thing, to get pebble it's must to burn 2000 NUM, but I feel it's not worth to burn 2000 NUM and to get only to attend the meeting, and other one will keep the 2000 NUM and wait for the market to go up and will gain the new price of the market and cash it out with 10X for example. So pebble has to have different benefits plus governance meeting.” – Crytoguy86
 
 “Owning Pebble is not very incentive, especially that it can be acquired only by burning tokens but it gives no voting power. There could be some more perks encouraging ppl to acquire it. Maybe there could be some time limited campaigns allowing to acquire Pebble also by staking not by burning tokens.” – AniaBeg
 
@@ -28,7 +28,7 @@
 
 “As i saw on the post it says that the proposer needs to stake 5000 $NUM to propose. But if the proposal fails then the 5000 num will be burnt .This can minimize our proposals due to the risk that if proposal fails the 5000 num burnt So i suggest team to modify the rule that if proposal fails then also that num will be refunded but this time as vesting for 6-8 months ✅ so that it boosts NFT holders to propose . And if the proposal passes introduce some rewards then with that 5000num refunded” – daredevil8871
 
-“when making proposals the owner of the Rose, Sky, and night must stake 5000 NuM if it passes the num will be refund plus EXTRA percentage on top, to motivate the members to propose and cuz there is risk of the proposal on the contrary will burnt. So no benefit of propose things and it's more risk than benefit. It should be rewarded as percentage extra num when will be refunded.” – Cryptoguy84
+“when making proposals the owner of the Rose, Sky, and night must stake 5000 NuM if it passes the num will be refund plus EXTRA percentage on top, to motivate the members to propose and cuz there is risk of the proposal on the contrary will burnt. So no benefit of propose things and it's more risk than benefit. It should be rewarded as percentage extra num when will be refunded.” – Cryptoguy86
 
 * **Incorporating $NUM staking with Numbers DAO**
 
