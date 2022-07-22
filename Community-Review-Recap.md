@@ -33,7 +33,7 @@
 
 “I believe an additional method of increasing the voting power of the CAPTCH-A NFT which can be explored is staking NUM for a longer period to have more voting rights or voting power if you are a CAPTCH-A holder. For example, the method of voting requires the burning of $NUM tokens (i.e., 1 $NUM = 1 vote power, 9 $NUM = 3 vote power). Another additional option which can be explored is to vote by staking NUM for a period of time. I will be using a random figure, but this can be done, say, by staking above 1000NUM for 360 days for 10 vote power or staking 1000NUM for 180 days to get 5 vote power. So. It can follow these mechanics for CAPTCH-A holders to increase their voting power. Stake 1000NUM for 90 days to get 10 voting power. Stake 10000NUM for 90 days to get 100 voting power. Stake 1000NUM for 180 days to get 20 voting power. Stake 10000NUM for 180 days to get 200 voting power. Stake 1000NUM for 360 days to get 40 voting power. Stake 10000NUM for 360 days to get 400 voting power. If the team decides to implement this, I believe the 90-day, 180-day, and 360-day staking periods should be used as the baseline. Staking amount and voting power can be changed based on what the team considers to be fair play.” – AkDefi (CV-002-F)
 
-“+voting power should be taken into consideration.” – arpana2628
+“+voting power should be taken into consideration.” – arpana2628 (CV-002-F)
 
 * **Burning $NUM to propose**
 
