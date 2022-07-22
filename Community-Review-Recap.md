@@ -49,7 +49,7 @@
 
 * **40% DAO powered set as team reserved**
 
-“I observed that 40% of the minted CAPTCH-A will be set as the team preserved. So how is the team planning to use these in the future.” – Lasheron
+“I observed that 40% of the minted CAPTCH-A will be set as the team preserved. So how is the team planning to use these in the future.” – Lasheron (CV-002-G)
 
 * **Adding additional incentives for CAPTCH-A and DAO participation**
 
