@@ -53,7 +53,7 @@
 
 * **Adding additional incentives for CAPTCH-A and DAO participation**
 
-“Would it be possible to provide some perks to make holding CAPTCH-A NFTs more attractive something like allowing a limited amount of free minting and listing of Captures on the NFT marketplace using network actions.” – Lasheron (CV-002-G)
+“Would it be possible to provide some perks to make holding CAPTCH-A NFTs more attractive something like allowing a limited amount of free minting and listing of Captures on the NFT marketplace using network actions.” – Lasheron (CV-002-B)
 
 * **Request for additional resources**
 
