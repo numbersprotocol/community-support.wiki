@@ -9,12 +9,7 @@ As a community-driven photo network, Numbers Protocol will also leverage NUM rew
   * [Burn & Buy-Back Report: Q1 2022](https://medium.com/numbers-protocol/burn-buy-back-report-march-2022-a8ba83a23f2)
   * [Burn & Buy-Back Report: Q2 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q2-2022-408d5568b201)
   * [Burn & Buy-Back Report: Q3 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q3-2022-a631e0366123)
-
-* [Whitepaper](https://link.numbersprotocol.io/litepaper)
-* Information
-  * [DAO Data](https://daomaker.com/company/numbers-protocol#metrics)
-  * [CoinMarketCap](https://coinmarketcap.com/currencies/numbers-protocol)
-  * [CoinGecko](https://www.coingecko.com/en/coins/numbers-protocol)
+* [Whitepaper](https://docs.num.network/introduction/num-token)
 * Maximum supply: 1,000,000,000
 * Circulating supply (updated 06 Oct 2022): 195,843,081
 * Total supply: 225,965,549
