@@ -12,12 +12,6 @@ There are several main sections you will see in this Wiki:
   * What you can expect: Articles to explain what's the vision of Numbers, problems we care about, use cases and the basic introduction of products.
   * Ideal for: If you are new to Numbers and do not have a technical background.
 
-* Principles & Standards:
-  * Description: Policy and the standards followed in Numbers Protocol.
-  * Target audience: Everyone.
-  * What you can expect: Overview of policies and the standards followed by Numbers Protocol.
-  * Ideal for: Everyone.
-
 * Product Design:
   * Description: Protocol and product design with architecture. 
   * Target audience: Community members who are eager to learn more details about Numbers Protocol and its products.
