@@ -17,15 +17,7 @@ As a community-driven photo network, Numbers Protocol will also leverage NUM rew
   * [Market Cap = Current Price * Circulating Supply](https://support.coinmarketcap.com/hc/en-us/articles/360043836811-Market-Capitalization-Cryptoasset-Aggregate-)
   * Because token price is dynamic, you need to do a simple calculation to get the market cap at the moment.
   * To get circulation, go to the [Distribution Updates](#distribution-updates) section.
-* Exchanges
-  * [KuCoin (support Margin Trading)](https://trade.kucoin.com/trade/NUM-USDT)
-  * [HuobiGlobal](https://www.huobi.com/en-us/exchange/num_usdt/)
-  * [Gate.io](https://www.gate.io/trade/NUM_USDT)
-  * [MEXC (support Margin Trading)](https://www.mexc.com/exchange/NUM_USDT)
-  * [LBank](https://www.lbank.info/exchange/num/usdt)
-  * [Uphold](https://uphold.com/prices/crypto/numbers-protocol)
-  * [Uniswap](https://app.uniswap.org/#/swap?inputCurrency=0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48&outputCurrency=0x3496b523e5c00a4b4150d6721320cddb234c3079)
-  * [PancakeSwap](https://pancakeswap.finance/swap?inputCurrency=0xe9e7cea3dedca5984780bafc599bd69add087d56&outputCurrency=0xeceb87cf00dcbf2d4e2880223743ff087a995ad9)
+* [Exchanges, Swap and Staking information](https://num.numbersprotocol.io/)
 
 ## Token Contracts
 
