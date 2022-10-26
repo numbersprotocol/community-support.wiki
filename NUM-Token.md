@@ -1,4 +1,4 @@
-This Wiki is mainly for providing information and instructions for the NUM community as well as token activities such as distribution records. If you are looking for information such as token utilities, token allocation, distribution schedule, etc, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/num-token)
+This Wiki is mainly for providing **information and instructions for the NUM community** as well as **token activities such as distribution records**. If you are looking for information such as token utilities, token allocation, distribution schedule, etc, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/num-token)
 
 ## Overview
 
