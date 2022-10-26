@@ -1,15 +1,11 @@
+This Wiki is mainly for providing information and instructions for the NUM community as well as token activities such as distribution records. If you are looking for information such as token utilities, token allocation, distribution schedule, etc, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/num-token)
+
 ## Overview
 
 NUM is the native protocol token for the Numbers Protocol Decentralized Photo Network. As a utility token, NUM holders can utilize the token to pay for services within the network. These services, which we refer to as Network Actions, include asset registration, listing onto network marketplaces, and storage onto more robust forms of decentralized storage. As the Numbers ecosystem develops, the number of Network Actions will increase and stretch into other areas such as social media, news, gaming, and entertainment.
 
 As a community-driven photo network, Numbers Protocol will also leverage NUM rewards to incentivize adoption and contributions to the network. This is done in 4 ways: Staking, Integrity Reward, Verification Reward, and Governance. The rest of this wiki will cover the 4 NUM reward mechanisms in detail.
 
-
-* [Asset & Deflationary Token Economy](https://medium.com/numbers-protocol/numbers-protocol-asset-deflationary-token-economy-aeb0336e3711) (updated 14 Jan 2022)
-  * [Burn & Buy-Back Report: Q1 2022](https://medium.com/numbers-protocol/burn-buy-back-report-march-2022-a8ba83a23f2)
-  * [Burn & Buy-Back Report: Q2 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q2-2022-408d5568b201)
-  * [Burn & Buy-Back Report: Q3 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q3-2022-a631e0366123)
-* [Whitepaper](https://docs.num.network/introduction/num-token)
 * Maximum supply: 1,000,000,000
 * Circulating supply (updated 06 Oct 2022): 195,843,081
 * Total supply: 225,965,549
@@ -25,35 +21,6 @@ As a community-driven photo network, Numbers Protocol will also leverage NUM rew
 * Binance Smart Chain: [`0xeceb87cf00dcbf2d4e2880223743ff087a995ad9`](https://bscscan.com/token/0xeceb87cf00dcbf2d4e2880223743ff087a995ad9)
 * ThunderCore: [`0x9bafb0da04147276711721627bf37b026dbfe10f`](https://viewblock.io/thundercore/address/0x9bafb0da04147276711721627bf37b026dbfe10f)
 * Please kindly be noted, since users may use bridges to port tokens between each network, the circulating supply MAY NOT equal to the number appearing on the token metrics. If you are interested in knowing how many tokens were minted for each distribution, check the minting transactions. The total sum would match.
-
-
-## Token allocation 
-* Chart
-
-    <img src="https://bafkreihntyqnyvysvanw4yj3ohjnqfmhx4cddbq74sqeg7gl3erwccuddy.ipfs.dweb.link/" width="70%" />
-
-    For the detailed description and vesting of every lot, please see [Litepaper](https://link.numbersprotocol.io/litepaper).
-
-* Table
-
-    | Lot | Percentage to Total Supply| Tokens |
-    |--|--:|--:|
-    | Private Sale | 17.51% | 175,125,000 |
-    | Public Sale  | 3.19% | 31,875,000 |
-    | Pre-Listing Partners and Consultants | 1.50% | 15,000,000 |
-    | Liquidity | 10.00% | 100,000,000 |
-    | User Reward and Staking | 27.00% | 270,000,000 |
-    | Ecosystem | 22.80% | 228,000,000 |
-    | Marketing | 0.50%  | 5,000,000 |
-    | Team and Advisors | 17.50% | 175,000,000 |
-
-    For the detailed description and vesting of every lot, please see [Litepaper](https://link.numbersprotocol.io/litepaper).
-
-* Token unlock schedule
-
-    <img src="https://bafkreidk62sab2qr7myfsqjpitia7hjiw3vlh4oqxeswhgjkkbhtoqymse.ipfs.dweb.link/" width="70%" />
-
-    This chart was created based on the schedule that Network Launch should happen 6 months after the token generation event (TGE). 
 
 ## Distribution Updates
 
