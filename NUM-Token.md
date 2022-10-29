@@ -2,10 +2,6 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 ## Overview
 
-NUM is the native protocol token for the Numbers Protocol Decentralized Photo Network. As a utility token, NUM holders can utilize the token to pay for services within the network. These services, which we refer to as Network Actions, include asset registration, listing onto network marketplaces, and storage onto more robust forms of decentralized storage. As the Numbers ecosystem develops, the number of Network Actions will increase and stretch into other areas such as social media, news, gaming, and entertainment.
-
-As a community-driven photo network, Numbers Protocol will also leverage NUM rewards to incentivize adoption and contributions to the network. This is done in 4 ways: Staking, Integrity Reward, Verification Reward, and Governance. The rest of this wiki will cover the 4 NUM reward mechanisms in detail.
-
 * Maximum supply: 1,000,000,000
 * Circulating supply (updated 06 Oct 2022): 195,843,081
 * Total supply: 225,965,549
