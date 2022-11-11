@@ -22,7 +22,7 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
-### 2022-11-12
+### 2022-11-13
 
 * Event: November unlock
 * Distribution Capture: [bafybeid4sagwc2p4rns53lo73fjwh6hbqri5csaoy4pjralxvq3l2dsaga](https://nftsearch.site/asset-profile?cid=bafybeid4sagwc2p4rns53lo73fjwh6hbqri5csaoy4pjralxvq3l2dsaga)
