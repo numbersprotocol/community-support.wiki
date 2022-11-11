@@ -22,6 +22,34 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
+### 2022-11-12
+
+* Event: November unlock
+* Distribution Capture: [bafybeid4sagwc2p4rns53lo73fjwh6hbqri5csaoy4pjralxvq3l2dsaga](https://nftsearch.site/asset-profile?cid=bafybeid4sagwc2p4rns53lo73fjwh6hbqri5csaoy4pjralxvq3l2dsaga)
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0x6affbd2ce591d5faff2a3dda7549a24dfc5fca7ac75af4a0d7c6d274990ecad8`](https://etherscan.io/tx/0x6affbd2ce591d5faff2a3dda7549a24dfc5fca7ac75af4a0d7c6d274990ecad8)| 15,139,106|
+   | [`0x89540c8256b3ee0fd5e87428366d5939c1332ff767f6747ef63e7f55dc01488e`](https://mainnet.num.network/tx/0x89540c8256b3ee0fd5e87428366d5939c1332ff767f6747ef63e7f55dc01488e) | 3,000,000|
+   | Total | 18,139,106 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | 6-month lock |
+    | Liquidity | 3.0% | 3,000,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
+    | User Reward and Staking | 1.0% | 2,700,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 7.5% | 375,000 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
+
 ### 2022-10-14
 
 * Event: October unlock
