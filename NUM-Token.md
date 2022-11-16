@@ -3,8 +3,8 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 ## Overview
 
 * Maximum supply: 1,000,000,000
-* Circulating supply (updated 06 Oct 2022): 195,843,081
-* Total supply: 225,965,549
+* Circulating supply (updated 16 Nov. 2022): 213,967,162
+* Total supply: 244,104,655
 * Market Cap
   * [Market Cap = Current Price * Circulating Supply](https://support.coinmarketcap.com/hc/en-us/articles/360043836811-Market-Capitalization-Cryptoasset-Aggregate-)
   * Because token price is dynamic, you need to do a simple calculation to get the market cap at the moment.
