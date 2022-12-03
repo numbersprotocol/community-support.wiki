@@ -1,12 +1,5 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
-## Activities
-* Jul. 8, 2022 Draft
-* Jul. 8~18, 2022 Community Review
-* Jul. 22, 2022 [Community Review Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)
-* Jul. 27, 2022 Numbers DAO updates: Official notification email for 1st batch of Snow/Rose whitelist for Numbers DAO was sent. The acquiring page will open on Aug 4 for winners to get their CAPTCH-A. We'll share Sky & Night nominees' public profiles before the first DAO voting. Stay tuned!
-
-
 ## DAO Meeting Results
 ### 2022-11-25
 * Subject ID: 2
