@@ -7,7 +7,7 @@ This site is for recording the community reviews and activities of Numbers DAO. 
 * Jul. 27, 2022 Numbers DAO updates: Official notification email for 1st batch of Snow/Rose whitelist for Numbers DAO was sent. The acquiring page will open on Aug 4 for winners to get their CAPTCH-A. We'll share Sky & Night nominees' public profiles before the first DAO voting. Stay tuned!
 
 
-## Meeting Results
+## DAO Meeting Results
 ### 2022-11-25
 * Subject ID: 2
 * Subject: Community should have the right to review Sky/Night nomination process.
@@ -38,4 +38,4 @@ This site is for recording the community reviews and activities of Numbers DAO. 
 | **Topic** | **Schedule** | **Status** | |
 | :--------  | :------------ |  :--------- |  :--------- |
 | NUM Token Rewards & Utility | 17th Nov - 16th Dec, 2021 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)|
-| Numbers DAO voting rule  | 8th Jul - 18th Jul , 2022 | On-going    | |
+| Numbers DAO voting rule  | 8th Jul - 18th Jul , 2022 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap) |
