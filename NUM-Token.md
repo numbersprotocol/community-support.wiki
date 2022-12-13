@@ -22,6 +22,35 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
+### 2022-12-13
+
+* Event: December unlock
+* Distribution Capture:
+    1. [bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja](https://nftsearch.site/asset-profile?cid=bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja)
+    2. [bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44](https://nftsearch.site/asset-profile?cid=bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44)
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0xc20e2e32396b3555140f4cc2dfacf50cc334b6d49ded042c5a137ab31442b317`](https://mainnet.num.network/transaction/0xc20e2e32396b3555140f4cc2dfacf50cc334b6d49ded042c5a137ab31442b317)| 32,414,106 |
+   | Total | 32,414,106 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 6,375,000 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 3,375,000 | 6-month lock |
+    | Liquidity | 3.0% | 5,200,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
+    | User Reward and Staking | 1.0% | 5,400,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 7.5% | 375,000 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
+
 ### 2022-11-13
 
 * Event: November unlock
