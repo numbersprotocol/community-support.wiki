@@ -26,8 +26,8 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
 
 * Event: December unlock
 * Distribution Capture:
-    1. [bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja](https://nftsearch.site/asset-profile?cid=bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja)
-    2. [bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44](https://nftsearch.site/asset-profile?cid=bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44)
+    1. [`bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja`](https://nftsearch.site/asset-profile?cid=bafybeidvrdzgc7xrcl7v7cmr5omlua3fsxf6ch2hrmvo6sxkgipj6au6ja)
+    2. [`bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44`](https://nftsearch.site/asset-profile?cid=bafybeidfg7vcg5v5ha55hi4j5ao7w6gdgyi2vsyzeorcri3eifckpkrv44)
 * Minting transactions:
 
    | Transaction | Minted tokens|
