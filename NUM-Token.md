@@ -40,9 +40,9 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
     |--|--:|--:|--|
     | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
     | Public Sale  | 20% | 6,375,000 | Vesting: 20% quarterly |
-    | Pre-Listing Partners and Consultants | 22.5% | 3,375,000 | 6-month lock |
-    | Liquidity | 5.2% | 5,200,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
-    | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Pre-Listing Partners and Consultants | 22.5% | 3,375,000 | Vesting: 22.5% on month 7, 13, 16, 19 |
+    | Liquidity | 5.2% | 5,200,000 | Vesting: 5.2% monthly for the second year |
+    | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 2% monthly starting from the second year until all tokens are distributed |
     | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
     | Marketing | 0.0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
     | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
