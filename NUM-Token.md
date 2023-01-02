@@ -13,7 +13,7 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 ## Token Contracts
 
-* Mainnet: (Native coin does not have a token contract)
+* Mainnet: (Native coin and does not have ERC20 token contract)
 * Ethereum: [`0x3496B523e5C00a4b4150D6721320CdDb234c3079`](https://etherscan.io/token/0x3496B523e5C00a4b4150D6721320CdDb234c3079)
 * Binance Smart Chain: [`0xeceb87cf00dcbf2d4e2880223743ff087a995ad9`](https://bscscan.com/token/0xeceb87cf00dcbf2d4e2880223743ff087a995ad9)
 * ThunderCore: [`0x9bafb0da04147276711721627bf37b026dbfe10f`](https://viewblock.io/thundercore/address/0x9bafb0da04147276711721627bf37b026dbfe10f)
