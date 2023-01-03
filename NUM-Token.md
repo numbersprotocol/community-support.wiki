@@ -329,9 +329,24 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
 
 * Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
 
-## NUM Point price update
+## Capture Credit (previous named NUM Point) price update
 
 * 2022-09-30
   * NUM Token price: 0.052 USD
-  * NUM Point price: 0.078 USD
+  * Capture Credit price: 0.078 USD
 
+## [Asset & Deflationary Token Economy/Burn & Buyback](https://medium.com/numbers-protocol/numbers-protocol-asset-deflationary-token-economy-aeb0336e3711) (updated 14 Jan 2022)
+
+[Burn & Buy-Back Report: Q1 2022](https://medium.com/numbers-protocol/burn-buy-back-report-march-2022-a8ba83a23f2)
+
+The Numbers team completed the first round of its Burn & Buy-Back plan on March 28, 2022 . A total of 2,542,129 NUM was removed from circulation.
+
+[Burn & Buy-Back Report: Q2 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q2-2022-408d5568b201)
+
+Numbers team completed the second quarterly Burn & Buy-Back plan on June 27, 2022. A total of 956,895 NUM was removed from circulation.
+
+[Burn & Buy-Back Report: Q3 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q3-2022-a631e0366123)
+Numbers team completed the third quarterly Burn & Buy-Back plan on September 27, 2022. A total of 1,804,784 NUM was removed from circulation.
+
+[Burn & Buy-Back Report: Q4 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q4-2022-4655e4dabf56)
+Numbers team completed the fourth quarterly Burn & Buy-Back plan on December 27, 2022. A total of 1,380,148 NUM has been removed from circulation.
