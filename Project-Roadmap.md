@@ -61,7 +61,12 @@ Major Quarterly Goals
      - [XYFinance(DEX)](https://twitter.com/numbersprotocol/status/1600829562233159685), [LBank Mainnet NUM listing(CEX)](https://twitter.com/numbersprotocol/status/1608327076490186752)
    * Launch Validator Plan for business partner: The plan is launched and share with our business partners.
    * Achieve a total of 3M+ NUM consumption & buyback in 2022
-     - So far, a total of 6,683,956 NUM was removed from circulation. Check out 2002 Q1-Q4 Burn and Buyback report [here](So far, a total of 6,683,956 NUM was removed from circulation.)
+     - So far, a total of 6,683,956 NUM was removed from circulation. Check out 2002 Q1-Q4 Burn and Buyback report [here](2022 Important history archive - protocol use case
+Capture App Mainnet NUM migration - product
+Support Mainnet integrity records in App & API - product
+Global event exposure - marketing
+Art & Creativity collaboration - partnership
+Update Q2 roadmap)(So far, a total of 6,683,956 NUM was removed from circulation.)
    * Update 2023 goal and Q1 roadmap: Update on Jan 4th, 2023.
 
 For easier tracking milestone delivered in 2022, please visit [this spreadsheet](https://docs.google.com/spreadsheets/d/1LUKdDFrN4YDo3S600-zglxJubOM9nzSTonKSVXxR158/edit#gid=0)
