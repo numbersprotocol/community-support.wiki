@@ -7,12 +7,12 @@ This roadmap is updated on a quarterly basis. The team does our best to follow t
 
 Major Quarterly Goals
  * Q1
-   *2022 Important history archive Web3
-   *Capture App Mainnet NUM migration
-   *Support Mainnet integrity records in App & API
-   *Global event exposure
-   *Art & Creativity collaboration
-   *Update Q2 roadmap
+   * 2022 Important history archive Web3
+   * Capture App Mainnet NUM migration
+   * Support Mainnet integrity records in App & API
+   * Global event exposure
+   * Art & Creativity collaboration
+   * Update Q2 roadmap
 
 ***
 
