@@ -3,7 +3,7 @@
 This roadmap is updated on a quarterly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
 
 ## 2023
-# Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms looking to tap into the Web3 technology.
+### Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms looking to tap into the Web3 technology.
 
 Major Quarterly Goals
  * Q1
