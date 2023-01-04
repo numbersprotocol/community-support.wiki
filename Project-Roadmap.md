@@ -2,6 +2,20 @@
 
 This roadmap is updated on a quarterly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
 
+## 2023
+# Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms looking to tap into the Web3 technology.
+
+Major Quarterly Goals
+ * Q1
+   *2022 Important history archive Web3
+   *Capture App Mainnet NUM migration
+   *Support Mainnet integrity records in App & API
+   *Global event exposure
+   *Art & Creativity collaboration
+   *Update Q2 roadmap
+
+***
+
 ## 2022
 
 Major Quarterly Goals
@@ -39,11 +53,16 @@ Major Quarterly Goals
 
  * Q4
    * 1,000,000 Capture App users
-   * Numbers Mainnet launch
-   * Top 10 exchange listing
-   * Launch Validator Plan for business partner
+     - Google Play total user size: 865,288
+     - App Store total user size: 32,785
+     - Total user size: 898,073, will get 1M by Jan, 2023.
+   * [Numbers Mainnet launch](https://www.numbersprotocol.io/blog/numbers-mainnet-ushering-in-a-new-era-of-digital-media-trust) on Dec 1st.
+   * Top 10 exchange listing: Considering the market condition and the distrust of CEX, we replace the goal to support Mainnet NUM on XY Finance (DEX) amd LBank.
+     - [XYFinance(DEX)](https://twitter.com/numbersprotocol/status/1600829562233159685), [LBank Mainnet NUM listing(CEX)](https://twitter.com/numbersprotocol/status/1608327076490186752)
+   * Launch Validator Plan for business partner: The plan is launched and share with our business partners.
    * Achieve a total of 3M+ NUM consumption & buyback in 2022
-   * Update 2023 goal and Q1 roadmap
+     - So far, a total of 6,683,956 NUM was removed from circulation. Check out 2002 Q1-Q4 Burn and Buyback report [here](So far, a total of 6,683,956 NUM was removed from circulation.)
+   * Update 2023 goal and Q1 roadmap: Update on Jan 4th, 2023.
 
 For easier tracking milestone delivered in 2022, please visit [this spreadsheet](https://docs.google.com/spreadsheets/d/1LUKdDFrN4YDo3S600-zglxJubOM9nzSTonKSVXxR158/edit#gid=0)
 
