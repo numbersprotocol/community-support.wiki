@@ -45,7 +45,7 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
     | Liquidity | 5.2% | 5,200,000 | Vesting: 5.2% monthly for the second year |
     | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 2% monthly starting from the second year until all tokens are distributed |
     | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
-    | Marketing | 0.0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Marketing | 0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
     | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
 
     Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
