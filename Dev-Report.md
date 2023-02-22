@@ -13,7 +13,7 @@ Current status:
 * Registration service - normal
 
 [ Solution ]
- ipfs gateway (s3-ipfs) instance reachability failed  => stop and start the instance.
+ipfs gateway (s3-ipfs) instance reachability failed  => stop and start the instance.
 another problem: pipedream commit api custom json string error => update implementation to support json object and json string
 create [[FR] Build a status service to display the current status](https://app.asana.com/0/1201016280880508/1204018689443492/f) future improvements
 
