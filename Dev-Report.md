@@ -1,9 +1,11 @@
 ### Asset registration failed Report (22 Feb 2023)
 
 [ Ticket Description ]
+
 Asset can't register successfully on Capture App
 
 [ Root Cause ]
+
 We realized the IPFS gateway was not healthy, which caused the failures of the API requests to pin metadata to IPFS. Since commit API relies on this API to pin AssetTree, and NFTRecords to IPFS, commit API also fails and leads to the failure of all registrations.
 
 Current status:
@@ -13,11 +15,13 @@ Current status:
 * Registration service - normal
 
 [ Solution ]
+
 ipfs gateway (s3-ipfs) instance reachability failed  => stop and start the instance.
 another problem: pipedream commit api custom json string error => update implementation to support json object and json string
 create [[FR] Build a status service to display the current status](https://app.asana.com/0/1201016280880508/1204018689443492/f) future improvements
 
 [ Ticket Closed Time ]
+
 close at 2022/02/22 14:17 taipei time
 Total time spent : 2 hours
 
