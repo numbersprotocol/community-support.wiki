@@ -1,3 +1,29 @@
+### Asset registration failed Report (22 Feb 2023)
+
+[ Ticket Description ]
+Asset can't register successfully on Capture App
+
+[ Root Cause ]
+We realized the IPFS gateway was not healthy, which caused the failures of the API requests to pin metadata to IPFS. Since commit API relies on this API to pin AssetTree, and NFTRecords to IPFS, commit API also fails and leads to the failure of all registrations.
+
+Current status:
+* IPFS Gateway - restarted, healthy
+* IPFS Metadata API - normal
+* Commit API - normal
+* Registration service - normal
+
+[ Solution ]
+ ipfs gateway (s3-ipfs) instance reachability failed  => stop and start the instance.
+another problem: pipedream commit api custom json string error => update implementation to support json object and json string
+create [[FR] Build a status service to display the current status](https://app.asana.com/0/1201016280880508/1204018689443492/f) future improvements
+
+[ Ticket Closed Time ]
+close at 2022/02/22 14:17 taipei time
+Total time spent : 2 hours
+
+
+***
+
 ### Network App Order Attack Report (25 Jun 2022)
 
 [ Ticket Description ]
@@ -17,6 +43,9 @@ Current tasks: 0
 [ Ticket Closed Time ]
 
 6:10 am UTC on 29th June 2022
+
+***
+
 
 ### Capture Wallet Migration (22 Mar 2022)
 
@@ -38,6 +67,9 @@ There are 7 users who withdraw BNB sent by the service wallet so that the migrat
 
 More details about Integrity Wallet v.s. Asset Wallet can be found [here](https://medium.com/numbers-protocol/new-wallet-page-landed-in-capture-app-7407cc54438f).
 
+***
+
+
 ### Unlock report (21 Mar 2022)
 
 Dear NUM community and Numbers Protocol supporters,
@@ -58,6 +90,9 @@ If you encounter any problem while claiming tokens, it may be
 Please contact private-sale@numbersprotocol.io. Our legal team will do our best to help you find a solution.
 
 Thank you very much for your always support. We won’t be able to go this far without you. If you have any questions regarding the distribution, please contact private-sale@numbersprotocol.io. We will continuously grow the project and make Numbers Protocol the foundation of the future Web 3.0 world.
+
+
+***
 
 
 ### Gift Capture error (24 Dec 2021)
