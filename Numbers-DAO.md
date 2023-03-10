@@ -32,3 +32,4 @@ This site is for recording the community reviews and activities of Numbers DAO. 
 | :--------  | :------------ |  :--------- |  :--------- |
 | NUM Token Rewards & Utility | 17th Nov - 16th Dec, 2021 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)|
 | Numbers DAO voting rule  | 8th Jul - 18th Jul , 2022 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap) |
+| Numbers Token Burn Discussion | 15th Feb - 6th Mar, 2023 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)|
