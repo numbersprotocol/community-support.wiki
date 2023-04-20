@@ -3,16 +3,33 @@
 This roadmap is updated on a quarterly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
 
 ## 2023
-### Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms looking to tap into the Web3 technology.
+### Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms who are looking for assuring provenance for their creations.
+
 
 Major Quarterly Goals
  * Q1
-   * 2022 Important history archive Web3
-   * Capture App Mainnet NUM migration
-   * Support Mainnet integrity records in App & API
+   * [2022 Important history archive Web3](https://archive.numbersprotocol.io/2022)
+     - The Numbers Archive project is dedicated to preserving the historical context of 2022 by securely archiving news and events of the year. This information will provide valuable insight into the cultural, political, and social landscape of the time and serve as a valuable resource for students, researchers, and educators to deepen their understanding of the events that shaped the world. The Web3 technology employed by the Numbers Archive ensures that the information is securely stored and easily accessible for future generations.
+   * [Capture App Mainnet NUM migration](https://medium.com/numbers-protocol/photo-registration-upgrade-exclusive-airdrop-for-active-users-ed2afa63687)
+     - Numbers Mainnet was fully implemented into Capture App on 2023/2/22
+   * [Support Mainnet integrity records in App & API](https://www.numbersprotocol.io/blog/num-powered-api-service)
+     - Supporting the integrity record in App & API from 2023/3/1
    * Global event exposure
+     - [Numbers Protocol Wins Metaverse & Web3 Category at SXSW Pitch, Solving Critical Issue of Digital Media Provenance for Humans and AI](https://apnews.com/press-release/pr-newswire/technology-pr-newswire-a87fc5d31c7918b4365dac12ecabf9c5)
    * Art & Creativity collaboration
+     - [Award-winning NFT artist & filmmaker Kira Burskyis our Featured Creator around SXSW!](https://twitter.com/captureapp_xyz/status/1635974138878730240)
+     - [Building a User-Owned and Community-Created Future: Numbers Protocol and Matters Lab Join Forces to Empower Digital Creators](https://medium.com/numbers-protocol/building-a-user-owned-and-community-created-future-numbers-protocol-and-matters-lab-join-forces-to-ab6ac6315e61)
+     - [Numbers Protocol and ACOY Collaborate to Strengthen Content Provenance and Authenticity for Global Music Artists and Record Labels](https://medium.com/numbers-protocol/numbers-protocol-and-acoy-collaborate-to-strengthen-content-provenance-and-authenticity-for-global-f0a8fae759fe)
+     - [Transforming the Music Industry: Numbers Protocol’s Efforts to Address Challenges of Authenticity and Provenance in the Age of GAI](https://medium.com/numbers-protocol/transforming-the-music-industry-numbers-protocols-efforts-to-address-challenges-of-authenticity-e35aebbd2641)
    * Update Q2 roadmap
+
+ * Q2
+   * Establish the standard(spec) for AI relations in Numbers Network
+   * Collaborate with well-known artists and art institutions to grow the human creativity registration in Numbers Network
+   * Build AI platform and database collaboration
+   * Release Capture management dashboard for creators
+   * Update Q3 roadmap
+
 
 ***
 
