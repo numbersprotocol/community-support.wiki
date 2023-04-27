@@ -1,8 +1,8 @@
 Current Staking and Farming Opportunities:
 
-**Numbers Mainnet (Jade) Staking**
-https://app.num.network/staking-mainnet-002
-https://app.num.network/staking-mainnet-001
+**Numbers Mainnet (Jade) Staking**  
+https://app.num.network/staking-mainnet-002  
+https://app.num.network/staking-mainnet-001  
 
 **BNB Chain Defi Staking**
 https://app.num.network/staking-bep-002
