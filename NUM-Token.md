@@ -469,3 +469,25 @@ Numbers team completed the third quarterly Burn & Buy-Back plan on September 27,
 
 [Burn & Buy-Back Report: Q4 2022](https://medium.com/numbers-protocol/burn-buy-back-report-q4-2022-4655e4dabf56)
 Numbers team completed the fourth quarterly Burn & Buy-Back plan on December 27, 2022. A total of 1,380,148 NUM has been removed from circulation.
+
+## Farms & Staking
+Current Staking and Farming Opportunities:
+
+**Numbers Mainnet (Jade) Staking**  
+https://app.num.network/staking-mainnet-002  
+https://app.num.network/staking-mainnet-001  
+
+**BNB Chain Defi Staking**  
+https://app.num.network/staking-bep-002  
+
+**ERC single staking**  
+https://app.uncx.network/chain/mainnet/farm/0x2113B90FACA9d942a729eBd6Bbac27Cb65F42E64  
+
+**Pancakeswap LP Farm**  
+https://app.uncx.network/chain/bsc/farm/0x59316E4c5180bbd007F5B417A5c74D986720F36e  
+
+**Legacy BUSD-NUM Farm**  
+https://tokensfarm.com/num/lp/3  
+
+**Uniswap LP Farm**  
+https://app.uncx.network/chain/mainnet/farm/0x006dC0a9cC491E12F46c91852392d90e5E17C060  
