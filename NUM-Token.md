@@ -25,6 +25,35 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
+### 2023-05-12
+
+* Event: 2304 unlock
+* Distribution Capture:
+    1. [`bafybeif65ugybd22whhx5eta3gfshbw4e6vrp3aa7vqguqsgjciubkh3la`](https://nftsearch.site/asset-profile?cid=bafybeif65ugybd22whhx5eta3gfshbw4e6vrp3aa7vqguqsgjciubkh3la)
+    2. [`bafybeicnxzan4c4bskkv4rnly3yh5yn2hil3fqagqo3zkpenlxgaw2ceny`](https://nftsearch.site/asset-profile?cid=bafybeicnxzan4c4bskkv4rnly3yh5yn2hil3fqagqo3zkpenlxgaw2ceny)
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0x9e088a45b9b0ca64f1b281ffcf9cadf320b2af599fa21fa793a7ba9669c76783`](https://mainnet.num.network/tx/0x9e088a45b9b0ca64f1b281ffcf9cadf320b2af599fa21fa793a7ba9669c76783) | 27,525,217 |
+   | Total | 27,525,217 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | Vesting: 22.5% on month 7, 13, 16, 19 |
+    | Liquidity | 5.2% | 5,200,000 | Vesting: 5.2% monthly for the second year |
+    | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 2% monthly starting from the second year until all tokens are distributed |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 2.78% | 4,861,111 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
+
 ### 2023-04-11
 
 * Event: 2303 unlock
