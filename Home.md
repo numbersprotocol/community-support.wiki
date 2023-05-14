@@ -2,7 +2,7 @@ Welcome to the Numbers Protocol wiki!
 
 This Wiki is mainly for providing the information and instructions for the Numbers community. If you are looking for more details such as the Overview of Numbers Protocol or the Technical documents, please visit [our GitBook site](https://docs.numbersprotocol.io/)
 
-# Community Principle
+# Community Principles
 
 **We're All About Openness and Honesty:** At Numbers Protocol, we're a community that values being open and straight-up. We believe in saying things as they are, sharing the right information, and admitting when we're wrong. Dishonesty has no place here. Instead, we aim to build a space where everyone feels they can trust each other.
 
