@@ -1,6 +1,18 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2023-03-30
+* Subject ID: 3
+* Subject: NUM Burning Mechanism basis should change from numbers of asset registration to numbers of mainnet transactions.
+* Results:
+  - Agree: 36 (78%)
+  - Disagree: 10 (22%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0x97fbE8BdFd061Ef9B02Bd85B21F0bd2A9d2Ab128?tab=transactions)
+  - [Disagree](https://mainnet.num.network/address/0xa61Ed2bf6B9e69145D05518293B7e32199e6507E?tab=transactions)
+* Summary: [The 3rd Numbers DAO Meeting/Voting Result](https://medium.com/numbers-protocol/the-3rd-numbers-dao-meeting-voting-result-340ce200e305)
+
+
 ### 2022-11-25
 * Subject ID: 2
 * Subject: Community should have the right to review Sky/Night nomination process.
