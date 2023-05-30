@@ -523,6 +523,7 @@ https://tokensfarm.com/num/lp/3
 https://tokensfarm.com/num/lp/4  
 
 **Uniswap LP Farm**  
+https://app.uncx.network/chain/mainnet/farm/0x006dC0a9cC491E12F46c91852392d90e5E17C060
 https://farm.unicrypt.network/farms?token=0x3496B523e5C00a4b4150D6721320CdDb234c3079
 https://app.uncx.network/chain/mainnet/farm/0xBd7BA34B33f6549559467c04A0a6737187Ca6D93
 https://app.unicrypt.network/chain/mainnet/farm/0xa4cfE3DD48A51951C60819e6f49683B34589461f
