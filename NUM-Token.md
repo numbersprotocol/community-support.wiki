@@ -511,16 +511,18 @@ https://app.num.network/staking-bep-002
 https://app.num.network/staking  
 
 **ERC single staking**  
+https://app.num.network/staking-erc-001  
+https://tokensfarm.com/num/staking/2  
 https://tokensfarm.com/num/staking/1  
-https://tokensfarm.com/num/staking/2   
+ 
 
 **Pancakeswap LP Farm**  
 https://app.uncx.network/chain/bsc/farm/0x59316E4c5180bbd007F5B417A5c74D986720F36e  
 
 **Legacy BUSD-NUM Farm**  
-https://tokensfarm.com/num/lp/2  
+https://tokensfarm.com/num/lp/4   
 https://tokensfarm.com/num/lp/3  
-https://tokensfarm.com/num/lp/4  
+https://tokensfarm.com/num/lp/2   
 
 **Uniswap LP Farm**  
 https://app.uncx.network/chain/mainnet/farm/0x006dC0a9cC491E12F46c91852392d90e5E17C060
