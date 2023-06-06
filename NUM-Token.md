@@ -510,7 +510,7 @@ https://app.num.network/staking-mainnet-001
 **BNB Chain Single Staking**  
 https://app.num.network/staking  
 
-**ERC20 single staking**
+**ERC20 single staking**   
 https://app.unicrypt.network/chain/mainnet/farm/0xa4cfE3DD48A51951C60819e6f49683B34589461f
 https://app.unicrypt.network/chain/mainnet/farm/0x2113B90FACA9d942a729eBd6Bbac27Cb65F42E64
 https://tokensfarm.com/num/staking/2  
@@ -531,17 +531,17 @@ https://app.uncx.network/chain/bsc/farm/0x59316E4c5180bbd007F5B417A5c74D986720F3
 
 
 ### On-going
-**Numbers Mainnet (Jade) Staking**  
+**Numbers Mainnet (Jade) Staking**   
 https://app.num.network/staking-mainnet-002  
 
-**BNB Chain Single Staking**  
+**BNB Chain Single Staking**   
 https://app.num.network/staking-bep-002 
 
-**ERC20 single staking**
+**ERC20 single staking**   
 https://app.num.network/staking-erc-001
  
-**NUM-USDC LP Farming**  
+**NUM-USDC LP Farming**   
 https://app.uncx.network/chain/mainnet/farm/0x006dC0a9cC491E12F46c91852392d90e5E17C060
 
-**NUM-BUSD LP Farming**  
+**NUM-BUSD LP Farming**   
 https://app.uncx.network/chain/bsc/farm/0x59316E4c5180bbd007F5B417A5c74D986720F36e   
