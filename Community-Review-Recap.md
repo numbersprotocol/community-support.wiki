@@ -20,11 +20,12 @@ While the decision carries weighty implications, Numbers Protocol has maintained
 
 In essence, the community discussion around opening up the validator set and implementing delegated PoS has triggered a critical evaluation of the Numbers Protocol's decentralization approach and network resilience. The decision, ultimately, will significantly shape the Numbers Protocol's path forward.
 
-After the community review, the team adjusted the voting topic to:
+Following the community review, the team has made adjustments to the voting topic as below.
 * Subject: **Should Numbers network migrate gradually from permissioned PoS to permissionless PoS with delegation support?**
 * Agree: I want the Numbers network to be permissionless with delegation support after 12 months. If the team requires additional time after 12 months, they will share the migration status and technical considerations with the community.
-* Disagree: I prefer the Numbers network to remain permissioned PoS. The team will review this topic 12 months later.
+* Disagree: I prefer the Numbers network to remain permission PoS. The team will review this topic 12 months later.
 
+The fourth meeting and voting session of the Numbers DAO will take place from June 27th to June 29th, 2023.
 
 ***
 
