@@ -9,6 +9,7 @@
 ### Topics Covered:
 
 * **Decentralizing the validator set**   
+
 The Numbers community recently reviewed the possibility of opening up the validator set and implementing a delegated proof-of-stake (PoS) system. This was initiated to stimulate discussion around the pros and cons of such a move.
 
 Advantages cited include alignment with Numbers Protocol's core values of community and decentralization, enhanced utility for the NUM token, and increased network robustness. It would enable NUM stakers to delegate their stakes, share in validation rewards, and bolster the network's resilience against malicious attacks. It could also attract more community members interested in validating the Numbers Blockchain and add to the potential rewards pool.
