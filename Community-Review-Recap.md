@@ -1,4 +1,34 @@
 # Community Review Recap
+## #4 Pre-discussion: 4 NumbersDAO voting topic community review (Jun 5 - June 20, 2023)
+
+| **# of Comments** | 88 |
+| :--------  | :------------ |
+| **# of Participants** | 48 |
+| Community Member with most Comments | Mahabirgope |
+
+### Topics Covered:
+
+* **Decentralizing the validator set**
+The Numbers community recently reviewed the possibility of opening up the validator set and implementing a delegated proof-of-stake (PoS) system. This was initiated to stimulate discussion around the pros and cons of such a move.
+
+Advantages cited include alignment with Numbers Protocol's core values of community and decentralization, enhanced utility for the NUM token, and increased network robustness. It would enable NUM stakers to delegate their stakes, share in validation rewards, and bolster the network's resilience against malicious attacks. It could also attract more community members interested in validating the Numbers Blockchain and add to the potential rewards pool.
+
+On the downside, critics pointed to potential issues, such as the risk of introducing malicious actors into the ecosystem and the irreversible nature of the decision. Implementing such a change would require significant technical resources, possibly straining the Numbers Protocol's revenues. Also, running a validator requires considerable technical expertise and a substantial stake in NUM, which could pose a barrier to some community members.
+
+While the decision carries weighty implications, Numbers Protocol has maintained neutrality, encouraging open dialogue and shared perspectives among stakeholders. The organization believes in the power of community consensus and is eager to see how this critical decision unfolds. The organization is committed to making strides toward a more decentralized future, regardless of the decision's outcome.
+
+In essence, the community discussion around opening up the validator set and implementing delegated PoS has triggered a critical evaluation of the Numbers Protocol's decentralization approach and network resilience. The decision, ultimately, will significantly shape the Numbers Protocol's path forward.
+
+After the community review, the team adjusted the voting topic to:
+* Subject: **Should Numbers network migrate gradually from permissioned PoS to permissionless PoS with delegation support?**
+* Agree: I want the Numbers network to be permissionless with delegation support after 12 months. If the team requires additional time after 12 months, they will share the migration status and technical considerations with the community.
+* Disagree: I prefer the Numbers network to remain permissioned PoS. The team will review this topic 12 months later.
+
+
+***
+
+
+# Community Review Recap
 ## #3 Pre-discussion: 3rd NumbersDAO voting topic community review (Feb 15 - Mar 6, 2023)
 
 | **# of Comments** | 64 |
