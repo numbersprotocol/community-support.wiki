@@ -1,7 +1,7 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
-### 2023-06-27
+### 2023-07-04
 * Subject ID: 4
 * Subject: Should Numbers network migrate gradually from permissioned PoS to permissionless PoS with delegation support?
 * Results:
@@ -12,7 +12,7 @@ This site is for recording the community reviews and activities of Numbers DAO. 
   - [Disagree](https://mainnet.num.network/address/0xe325A8b9D54409cB983Bd8787246c0d11F150b18?tab=transactions)
 * Summary: [The 4th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/316)
 
-
+### 2023-03-30
 * Subject ID: 3
 * Subject: NUM Burning Mechanism basis should change from numbers of asset registration to numbers of mainnet transactions.
 * Results:
