@@ -47,13 +47,4 @@ This site is for recording the community reviews and activities of Numbers DAO. 
   - [Disagree](https://bscscan.com/token/0xeceb87cf00dcbf2d4e2880223743ff087a995ad9?a=0x4969d2741312c887c1e02953ddf4b6c93d59972d)
 * Summary: [The 1st Numbers DAO Meeting/Voting Result](https://medium.com/numbers-protocol/the-1st-numbers-dao-meeting-voting-result-872da6bac4c3)
 
-## Community Review
-
-### Reviews
-
-| **Topic** | **Schedule** | **Status** | |
-| :--------  | :------------ |  :--------- |  :--------- |
-| NUM Token Rewards & Utility | 17th Nov - 16th Dec, 2021 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)|
-| Numbers DAO voting rule  | 8th Jul - 18th Jul , 2022 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap) |
-| Numbers Token Burn Discussion | 15th Feb - 6th Mar, 2023 | Closed    | [Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)|
-| New NUM Burning Formula | 11 May - 31 May, 2023 | On Going   | [Leave Feedback](https://github.com/numbersprotocol/community-support/issues/283)|
+## Community Review: See [Community Review Recap](https://github.com/numbersprotocol/community-support/wiki/Community-Review-Recap)
