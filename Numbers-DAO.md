@@ -1,7 +1,7 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
-### 2023-03-30
+### 2023-06-27
 * Subject ID: 4
 * Subject: Should Numbers network migrate gradually from permissioned PoS to permissionless PoS with delegation support?
 * Results:
