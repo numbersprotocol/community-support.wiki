@@ -22,13 +22,26 @@ Major Quarterly Goals
      - [Numbers Protocol and ACOY Collaborate to Strengthen Content Provenance and Authenticity for Global Music Artists and Record Labels](https://medium.com/numbers-protocol/numbers-protocol-and-acoy-collaborate-to-strengthen-content-provenance-and-authenticity-for-global-f0a8fae759fe)
      - [Transforming the Music Industry: Numbers Protocol’s Efforts to Address Challenges of Authenticity and Provenance in the Age of GAI](https://medium.com/numbers-protocol/transforming-the-music-industry-numbers-protocols-efforts-to-address-challenges-of-authenticity-e35aebbd2641)
    * Update Q2 roadmap
+     - Updated on April 20.
 
  * Q2
    * Establish the standard(spec) for AI relations in Numbers Network
+     - Construct the AssetTree specification with 'generatedBy' and 'miningPreference' fields to demonstrate the asset's relationship with AI. Check on: [Capture Demo: Your Guide to Protect Content Provenance in Gen-AI Era](https://www.numbersprotocol.io/blog/protect-content-provenance-in-gen-ai-era)
    * Collaborate with well-known artists and art institutions to grow the human creativity registration in Numbers Network
+     - Partner with Visionary Artists, Prominent Record Labels, and Creative Platforms. Check on: [Forging Pathways of Innovation: Captivating Breakthroughs from Numbers' 2023 Mid-Year Business Highlights] (https://www.numbersprotocol.io/blog/bdhighlight2023s1)
    * Build AI platform and database collaboration
+     - We've signed an MOU and are currently integrating with AI platforms (due to NDA restrictions, the official announcement will be made soon!)
    * Release Capture management dashboard for creators
+     - We've launched the new 'Capture' on [Product Hunt](https://www.producthunt.com/posts/capture-12), complete with full Capture services. This includes Capture Cam (formerly known as Capture App), Capture Dashboard, and Capture Eye. Now, creators are able to manage their assets through the Capture Dashboard, benefiting from licensing and AI-related features.
    * Update Q3 roadmap
+     - Updated on July 11.
+
+ * Q3
+   * Extend NUM Ecosystem & Provenance Verification Services: Deepen partnerships, foster more NUM usage, and roll out provenance verification services to support creators and content platforms better.
+   * Optimize Capture Management Dashboard: Based on user feedback, improve the dashboard's functionality and user experience.
+   * Strengthen Global Art Institutions Partnerships: Broaden collaborations with prestigious art institutions, offering them our provenance and traceability services.
+   * Deepen AI Platform Collaborations: Continue fostering partnerships with AI platforms, leveraging mutual benefits and furthering our reach in the AI sector.
+   * Update Q4 Roadmap
 
 
 ***
