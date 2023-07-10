@@ -343,22 +343,88 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
 
 ### 2022-08-15
 * Event: [Vesting Schedule Update: June 2022](https://medium.com/numbers-protocol/vesting-schedule-update-june-2022-dbb0da048eac)
-* A total of 7,882,025 NUM Tokens have been locked this month
-  * Private sale tokens: 7,507,025 NUM
-  * Marketing tokens: 375,000 NUM
+* ~~A total of 7,882,025 NUM Tokens have been locked this month~~
+  * ~~Private sale tokens: 7,507,025 NUM~~
+  * ~~Marketing tokens: 375,000 NUM~~
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0xa4b66d3e30e61dd4e0d1fab5ab9d3f97143d35700bfdcbc3bb601610a9279e0d`](https://etherscan.io/tx/0xa4b66d3e30e61dd4e0d1fab5ab9d3f97143d35700bfdcbc3bb601610a9279e0d)| 18,139,106 |
+   | Total | 18,139,106 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | 6-month lock |
+    | Liquidity | 3.0% | 3,000,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
+    | User Reward and Staking | 1.0% | 2,700,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 7.5% | 375,000 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
 
 ### 2022-07-18
 * Event: [Vesting Schedule Update: June 2022](https://medium.com/numbers-protocol/vesting-schedule-update-june-2022-dbb0da048eac)
-* A total of 7,882,025 NUM Tokens have been locked this month
-  * Private sale tokens: 7,507,025 NUM
-  * Marketing tokens: 375,000 NUM
+* ~~A total of 7,882,025 NUM Tokens have been locked this month~~
+  * ~~Private sale tokens: 7,507,025 NUM~~
+  * ~~Marketing tokens: 375,000 NUM~~
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0x6f8abffa52ead4b93b584a676ee0f48b7d3ab9e616a144a3fb38a91ebb0e80a7`](https://etherscan.io/tx/0x6f8abffa52ead4b93b584a676ee0f48b7d3ab9e616a144a3fb38a91ebb0e80a7)| 18,139,106 |
+   | Total | 18,139,106 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | 6-month lock |
+    | Liquidity | 3.0% | 3,000,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
+    | User Reward and Staking | 1.0% | 2,700,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 7.5% | 375,000 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
 
 ### 2022-06-16
 * Event: [Vesting Schedule Update: June 2022](https://medium.com/numbers-protocol/vesting-schedule-update-june-2022-dbb0da048eac)
-* A total of 13,375,425 NUM Tokens have been locked this month
-  * Private sale tokens: 7,507,025 NUM
-  * Marketing tokens: 375,000 NUM
-  * Public sale tokens: 5,493,400 NUM
+* ~~A total of 13,375,425 NUM Tokens have been locked this month~~
+  * ~~Private sale tokens: 7,507,025 NUM~~
+  * ~~Marketing tokens: 375,000 NUM~~
+  * ~~Public sale tokens: 5,493,400 NUM~~
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0xb1a81a9509673c448353fb4e089a1667b246bfaee614feb20d691f805f2c3957`](https://etherscan.io/tx/0xb1a81a9509673c448353fb4e089a1667b246bfaee614feb20d691f805f2c3957)| 27,889,106 |
+   | Total | 27,889,106 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 4.3% | 7,504,106 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 20% | 6,375,000 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 22.5% | 3,375,000 | 6-month lock |
+    | Liquidity | 3.0% | 3,000,000 | Vesting: 3.0% monthly for the first year, preserved for future liquidity is there is a need |
+    | User Reward and Staking | 1.0% | 2,700,000 | Vesting: 1.0% monthly for the first year, preserved for project users and holders |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 7.5% | 375,000 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 0% | 0 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
 
 ### 2022-05-17
 
