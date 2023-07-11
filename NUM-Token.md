@@ -638,6 +638,7 @@ https://app.num.network/staking-mainnet-002
 
 **BNB Chain Single Staking**  
 https://app.num.network/staking  
+https://app.num.network/staking-bep-002  
 
 **ERC20 single staking**   
 https://app.unicrypt.network/chain/mainnet/farm/0xa4cfE3DD48A51951C60819e6f49683B34589461f
@@ -664,7 +665,7 @@ https://app.uncx.network/chain/bsc/farm/0x59316E4c5180bbd007F5B417A5c74D986720F3
 https://app.num.network/staking-mainnet-003  
 
 **BNB Chain Single Staking**   
-https://app.num.network/staking-bep-002 
+
 
 **ERC20 single staking**   
 https://app.num.network/staking-erc-001
