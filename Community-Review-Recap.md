@@ -1,4 +1,40 @@
 # Community Review Recap
+## #5 Pre-discussion: 5th NumbersDAO voting topic community review (Aug 14 - Aug 28, 2023)
+
+| **# of Comments** | 6 |
+| :--------  | :------------ |
+| **# of Participants** | 6 |
+
+### Topics Covered:
+
+* **Token Allocations**   
+
+The Numbers community recently reviewed the current token allocation of Numbers Protocol and the possibility of adjusting some of the allocated tokens of Teams & Advisors into the ecosystem. This was initiated to stimulate discussion around the pros and cons of such a move.
+
+Current token allocation :
+17.5% Tokens for the Team & Advisors
+22.8% Tokens for the Ecosystem
+
+Proposed token allocation : 
+15.0% Tokens for the Team & Advisors
+25.3% Tokens for the Ecosystem
+
+Advantages of such a move include a more decentralized governance structure, expanded network of users, developer and investors, more resilient ecosystem, and improved liquidity. The DAO member acknowledges the potential of drawing a larger user base & developers, and increased investor’s interest in the project. 
+
+On the downside, there are several potential issues following this implementation such as negative market perceptions, and regulatory concerns. Some DAO members also voiced concern such as reduced motivation from the team & advisors or possibly resentment / dissatisfaction on the decision, and potential technical challenge to ensure the distributed token is actively leveraged for the project’s growth.
+
+While the decision carries weighty implications, Numbers Protocol has maintained neutrality, encouraging open dialogue and shared perspectives among stakeholders. The organization believes in the power of community consensus and is eager to see how this critical decision unfolds. The organization is committed to making strides toward a more decentralized future, regardless of the decision's outcome.
+
+Following the community review, the team has made adjustments to the voting topic as below.
+* Subject: **Should Numbers allocate a portion of Team Token to the Ecosystem?**
+* Agree: I want Numbers to allocate 2.5% of Team & advisor's token to the ecosystem.
+* Disagree: I would like to keep the current token allocation.
+
+The 5th meeting and voting session of the Numbers DAO will take place from September 18th to September 20th, 2023.
+
+***
+
+# Community Review Recap
 ## #4 Pre-discussion: 4 NumbersDAO voting topic community review (Jun 5 - June 20, 2023)
 
 | **# of Comments** | 88 |
