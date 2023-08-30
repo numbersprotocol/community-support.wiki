@@ -1,9 +1,9 @@
 # Community Review Recap
 ## #5 Pre-discussion: 5th NumbersDAO voting topic community review (Aug 14 - Aug 28, 2023)
 
-| **# of Comments** | 6 |
+| **# of Comments**     | 6 |
 | :--------  | :------------ |
-| **# of Participants** | 6 |
+| **# of Participants**     | 6 |
 
 ### Topics Covered:
 
