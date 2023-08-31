@@ -670,6 +670,7 @@ https://app.num.network/staking
 https://app.num.network/staking-bep-002  
 
 **ERC20 single staking**   
+https://app.num.network/staking-erc-001
 https://app.unicrypt.network/chain/mainnet/farm/0xa4cfE3DD48A51951C60819e6f49683B34589461f
 https://app.unicrypt.network/chain/mainnet/farm/0x2113B90FACA9d942a729eBd6Bbac27Cb65F42E64
 https://tokensfarm.com/num/staking/2  
@@ -697,7 +698,7 @@ https://app.num.network/staking-mainnet-003
 https://app.num.network/staking-bep-003
 
 **ERC20 single staking**   
-https://app.num.network/staking-erc-001
+https://app.num.network/staking-erc-002
  
 **NUM-USDC LP Farming**   
 https://app.uncx.network/chain/mainnet/farm/0x006dC0a9cC491E12F46c91852392d90e5E17C060
