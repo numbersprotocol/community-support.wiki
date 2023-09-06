@@ -10,7 +10,7 @@ Changelog :
 Please visit here to know more about our new Ambassador program : http://ambassador.numbersprotocol.io/
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-## This section below refer to outdated program, please visit the link above for the new program.
+This section below refer to outdated program, please visit the link above for the new program.
 
 ## #NUMARMY Ambassador Program
 ![](https://gateway.pinata.cloud/ipfs/QmPSyVmRFbZPqinnr1b46r5Pe74Je3z8pcBPXjzFVSGUDF?preview=1)
