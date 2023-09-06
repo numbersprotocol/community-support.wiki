@@ -10,9 +10,9 @@ Changelog :
 Please visit here to know more about our new Ambassador program : http://ambassador.numbersprotocol.io/
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-# This section below refer to outdated program, please visit the link above for the new program.
+## This section below refer to outdated program, please visit the link above for the new program.
 
-# #NUMARMY Ambassador Program
+## #NUMARMY Ambassador Program
 ![](https://gateway.pinata.cloud/ipfs/QmPSyVmRFbZPqinnr1b46r5Pe74Je3z8pcBPXjzFVSGUDF?preview=1)
 
 Numbers is building a decentralized photo network for creating community, value, and trust in digital media. We believe that Web3 can power a better, more responsible digital asset economy, but we can't do it alone! Join us on this mission and help us build a better future starting today!
