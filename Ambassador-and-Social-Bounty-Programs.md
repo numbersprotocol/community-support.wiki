@@ -1,7 +1,17 @@
 # Ambassador Program V3 launched on Sep. 2023.
-# Please visit here to know more: http://ambassador.numbersprotocol.io/
+
+Changelog : 
+1. Merge the role of Army and Soldier into a new role : Tier 1 Explorer - Social Sharing
+2. Previous role of Captain - Content writer is changed to : Tier 2 Overseer - Content Writer
+3. Previous role of Captain - Local Moderator is changed to : Tier 3 Guardian - Community growth supporter
+4. Previous role not specified above has been deleted.
+5. New reward schematic for Tier 1, 2, and 3
+
+Please visit here to know more about our new Ambassador program : http://ambassador.numbersprotocol.io/
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
+# This section below refer to outdated program, please visit the link above for the new program.
+
 # #NUMARMY Ambassador Program
 ![](https://gateway.pinata.cloud/ipfs/QmPSyVmRFbZPqinnr1b46r5Pe74Je3z8pcBPXjzFVSGUDF?preview=1)
 
