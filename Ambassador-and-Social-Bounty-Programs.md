@@ -1,4 +1,4 @@
-# New Ambassaprogram launched on Sep. 13, 2022.
+# Ambassador Program V3 launched on Sep. 2023.
 # Please visit here to know more: http://ambassador.numbersprotocol.io/
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
