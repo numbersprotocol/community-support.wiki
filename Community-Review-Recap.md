@@ -30,7 +30,8 @@ Following the community review, the team has made adjustments to the voting topi
 * Agree: I want Numbers to allocate 2.5% of Team & advisor's token to the ecosystem.
 * Disagree: I would like to keep the current token allocation.
 
-The 5th meeting and voting session of the Numbers DAO will take place from September 18th to September 20th, 2023.
+The 5th meeting and voting session of the Numbers DAO will take place from ~~September 18th to September 20th, 2023.~~
+To better prepare the Numbers DAO voting, we will postpone the voting period from October 4th to 6th,2023.
 
 ***
 
