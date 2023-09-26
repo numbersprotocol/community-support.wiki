@@ -692,7 +692,7 @@ Numbers team completed the fourth quarterly Burn & Buy-Back plan on June 27, 202
 ### Finished
 **Numbers Mainnet (Jade) Staking**  
 https://app.num.network/staking-mainnet-001   
-https://app.num.network/staking-mainnet-002 
+https://app.num.network/staking-mainnet-002   
 https://app.num.network/staking-mainnet-003    
 
 **BNB Chain Single Staking**  
