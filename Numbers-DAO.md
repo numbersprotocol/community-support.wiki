@@ -1,6 +1,17 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2023-10-12
+* Subject ID: 5
+* Subject: Should Numbers allocate a portion of Team Token to the Ecosystem?
+* Results:
+  - Agree: 35 (87.5%)
+  - Disagree: 5 (12.5%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0x3cDF5b92Ddd9669C07538241b252F70Bc5b06588?tab=transactions)
+  - [Disagree](https://mainnet.num.network/address/0xC5CfB6482fa0565f96e8CF0f02BDc81195Bf38A6?tab=transactions)
+* Summary: [The 5th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/347)
+
 ### 2023-07-04
 * Subject ID: 4
 * Subject: Should Numbers network migrate gradually from permissioned PoS to permissionless PoS with delegation support?
