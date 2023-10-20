@@ -38,10 +38,25 @@ Major Quarterly Goals
 
  * Q3
    * Extend NUM Ecosystem & Provenance Verification Services: Deepen partnerships, foster more NUM usage, and roll out provenance verification services to support creators and content platforms better.
+     - [Gas Fee Adjustment: Accessibility vs Economic value, Why not both?](https://www.numbersprotocol.io/blog/gas-fee-adjustment)
+     - [Numbers Innovation Program : Leading the Digital Provenance Future](https://www.numbersprotocol.io/blog/numbers-innovation-program)
    * Optimize Capture Management Dashboard: Based on user feedback, improve the dashboard's functionality and user experience.
+     - [Unlocking the Digital Media Provenance: Introducing Capture Upload with Numbers Protocol](https://www.numbersprotocol.io/blog/introducing-capture-upload)
+     - [Capture Demo: Your Guide to Protect Content Provenance in Gen-AI Era](https://www.numbersprotocol.io/blog/protect-content-provenance-in-gen-ai-era)
    * Strengthen Global Art Institutions Partnerships: Broaden collaborations with prestigious art institutions, offering them our provenance and traceability services.
+     - [Navigating the Future of Photography with Koen Van Damme | Capture, AI, and Beyond](https://www.numbersprotocol.io/blog/capture-ai-and-beyond)
+     - [Numbers Protocol Embarks on a Revolutionary Journey with OV x Farfetch Base Camp Accelerator: Pioneering Web3 Solutions for the Luxury Fashion Industry](https://www.numbersprotocol.io/blog/pioneering-web3-solutions-for-fashion-industry)
+     - [AI, Web3 & War Crimes: The Emmy Nominated Rolling Stone Project](https://www.numbersprotocol.io/blog/emmy-nominated)
+     - [Bridging into the Future : MILC and Numbers Protocol Partner to Connect the Physical and Digital](https://www.numbersprotocol.io/blog/milc-numbers)
    * Deepen AI Platform Collaborations: Continue fostering partnerships with AI platforms, leveraging mutual benefits and furthering our reach in the AI sector.
+     - [Unlocking the Future: A Dive into the AI-Blockchain Synergy with Numbers Protocol and Instill AI](https://www.numbersprotocol.io/blog/unlocking-the-future-a-dive-into-the-ai-blockchain-synergy)
+     - [Redefining Data Landscapes: Unlocking AI & Blockchain Synergies with Numbers Protocol and Instill AI's Revolutionary Collaboration](https://www.numbersprotocol.io/blog/unlocking-ai-blockchain-synergies)
+     - [AI Meets Blockchain: Charting the Future of Digital Transparency](https://www.numbersprotocol.io/blog/ai-meets-blockchain-charting-the-future-of-digital-transparency)
    * Update Q4 Roadmap
+     - Updated on Oct 20.
+
+ * Q4
+   * 
 
 
 ***
