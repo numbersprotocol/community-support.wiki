@@ -56,8 +56,12 @@ Major Quarterly Goals
      - Updated on Oct 20.
 
  * Q4
-   * 
-
+   * Global Expansion & Strategic Partnerships: Extend provenance services globally while partnering with major platforms, tech giants, and educational institutions to bolster the Numbers Protocol ecosystem.
+   * Enhanced Web3 & AI Integration: Fortify security with Web3 enhancements and ensure digital creation integrity by merging AI technologies with provenance verification.
+   * Refinement of Capture Dashboard & Capture Eye: Upgrade the Capture Dashboard and Capture Eye functionalities, focusing on user-friendliness, onboarding ease, and responsive design based on user feedback.
+   * Supporting Personalize Handle on Numbers Mainnet: Introduce unique personalized handles on the Numbers Mainnet for an individualized user experience.
+   * Brand Visibility: Launch a worldwide marketing push and actively participate in key tech and art events to amplify Numbers Protocol's brand presence.
+   * Update 2024 yearly goal and 2023 Q1 Roadmap
 
 ***
 
