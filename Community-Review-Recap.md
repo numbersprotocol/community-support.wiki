@@ -1,4 +1,47 @@
 # Community Review Recap
+## #6 Migration of Liquidity to PancakeSwap V3
+
+| **# of Community Member's Comments** | 8 |
+| :--------  | :------------ |
+| **# of Participants** | 7 |
+| Community Member with most Comments | kai0908 |
+
+### Topics Covered:
+
+* **Fragmented Liquidity**   
+
+Recently there has been concern about the high amount of impact by unexpected market condition to NUM token. After several discussion with advisors and expert in the related field, Numbers team, along with the community reviewed the plan to consolidate all DEX Liquidity to PancakeSwap V3.
+
+Currently NUM is available in both UniSwap(ERC-20) and PancakeSwap V2 (BEP-20), this resulted in fragmented liquidity in both chain and platforms. By consolidating the liquidity of both platform into PancakeSwap V3, it's expected to lessen the impact of unexpected market, while also offering several advantages.
+
+"This strategic shift seems well-considered given the changing market conditions. Focusing liquidity on the BNB Chain, where the community holdings are concentrated, can potentially benefit the ecosystem. It's important to adapt to the evolving crypto landscape for long-term success." - Westpaiid
+
+"This is notably a positive advancement and as always having the interest of the community at hand. Migration of liquidity to pancake swap V3 will definitely have a positive impact in the stability of the $NUM token giving the community an easy access to the token. The merits using the decentralised exchange (Dex) Pancake swap V3 are really welcoming and I hope the team Carry out proper risk assessment as well before executing the migration plan.." - fredlex
+
+* **The need of adding Mainnet NUM to another DEX**  
+
+"That's would be a great idea, I totally agree with your decision. Besides, I am concerning about the liquidity on Number Mainet as it is quite difficult to trade NUM tokens on its native blockchain. I hope Team wiil take a look into this situation and have a plan." - kai0908
+
+"I prefer using DEXes as it's quite complicated to trade on CEXes. I used to trade mainet NUM on XY Finance but it was really bad. I hope Number Mainet will be supported on some popular DEXes like Pancakeswap or Uniswap, etc." - kai0908
+
+"I find DEXs much more user-friendly than CEXs. My past NUM trading on XY Finance left a lot to be desired. Hoping that Number Mainet can soon join popular DEXs like Pancakeswap or Uniswap for a smoother experience!" - Karen5-hub
+
+### Response from Numbers Protocol
+
+It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic. Migration of Liquidity is an easy decision, and we are honored to have the community's insightful feedback for it.
+
+* **Regarding Fragmented Liquidity**
+
+Originally we established liquidity on both Ethereum and BNB Chain to build a healthy ecosystem for NUM. After recent observation and analysis, we notice that while the majority of Liquidity Providers are settled on Ethereum Chain, most of our community holdings are concentrated on BNB Chain. In response to that we believe that this is a good time to consolidate our liquidity into a single DEX on the BNB Chain. To further aid with a seamless decentralized trading environment, we plan to use NUM-USDT pairing for PancakeSwap V3 due to the popularity of Tether(USDT) as a stablecoin.
+
+* **Regarding The need of adding Mainnet NUM to another DEX**
+
+"Hi Kai, thanks for your input. For now you can trade Mainnet NUM on Gate.io and Lbank. We are exploring some other option too, we'll announce to the community when we have the concrete date, please don't worry." - Steffdarz
+
+The timeline for this migration is expected to happen on Mid November 2023, we will set up a announcement in the near future with more details on this decision.
+
+***
+
 ## #5 Pre-discussion: 5th NumbersDAO voting topic community review (Aug 14 - Aug 28, 2023)
 
 | **# of Community Member's Comments** | 6 |
