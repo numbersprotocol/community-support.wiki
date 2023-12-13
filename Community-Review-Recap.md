@@ -1,4 +1,60 @@
 # Community Review Recap
+## #7 Pre-discussion: 6th NumbersDAO voting topic community review
+
+| **# of Community Member's Comments** | 11 |
+| :--------  | :------------ |
+| **# of Participants** | 11 |
+
+### Topics Covered:
+
+* **Redirect Unsuccessful DAO Proposal Stakes to the Treasury**  
+ 
+Under the current system, members are required to stake 5,000 NUM when submitting a proposal. If the proposal is successful, these NUMs are returned; however, if the proposal fails, the NUMs are burnt.
+Proposal : Instead of burning the 5,000 NUM tokens staked for unsuccessful proposals, we should redirect these tokens to the DAO’s treasury.
+
+**Pros of the proposal**
+* Sustainable Growth : Replenishing the treasury with these tokens can contribute to the long-term sustainability and growth of the DAO. 5,000 NUM may not seem much for some people, but with growing interest and members of the Numbers DAO, we could expect to see more proposals being submitted.
+* Member Engagement : Reducing the risk associated with submitting proposals can lead to a more engaged and active community.
+* Economic Efficiency & Financial Strengthening of the DAO : This approach is economically efficient as it recycles tokens within the ecosystem instead of eliminating them. The additional tokens in the treasury can provide more funding for future projects, grants, or community initiatives.
+
+**Cons of the proposal**
+* Risk of Low-Quality Proposals : If there's less at stake for individuals submitting proposals, it could potentially lead to an increase in proposals that are not well-thought-out or are not in the best interest of the DAO.
+* Treasury Management : The increased flow of tokens into the treasury will require more details to the treasury management and decision-making process.
+
+### Highlighted view from the community
+
+"Redirecting unsuccessful DAO proposal stakes to the Treasury ensures a sustainable and efficient allocation of resources, maximizing the collective benefit for the community's growth and development, so I support it 👍" - Bikso1
+
+"I prefer the normal burning since we have already accustomed to that pattern, although change is constant but my stand remains 👍" - Westpaiid
+
+"Considering the pros which outweighs the cons, I think it will be more beneficial to implement
+Redirect Unsuccessful DAO Proposal Stakes to the Treasury, this will also lead to more idea and contributions from the community.
+However, critical measures should be taken into considerations before implementation." - fredlex
+
+"Channeling unfulfilled DAO proposal stakes into the Treasury ensures a resilient distribution of resources to foster community expansion. I advocate for this approach to h shared advantages. Nevertheless, I remain steadfast in endorsing the conventional burning method, honoring our familiarity with it amid the perpetual evolution of circumstances." - Carina470
+
+"The amount that will be burned should never be put into use. The deflationary structure must be preserved. In a bull market, any increase in circulation will decrease the price. Even if the burn amount is to be used, it can only be used once for listing on an exchange such as Binance by not burning the burn amount in 1 quarter." - ParamedicArt
+
+### Response from Numbers Protocol
+Thank you all for your thoughtful and insightful contributions during our pre-discussion on the proposal to redirect unsuccessful DAO proposal stakes to the treasury. It's encouraging to see such active participation and diverse viewpoints from our community members.
+
+We have carefully reviewed the comments and noticed a mix of opinions. There are valid arguments on both sides of the proposal, highlighting the complexity and importance of the decision we face.
+Observations from the Discussion:
+
+* Pros and Cons Acknowledged: Many of you have rightly pointed out the pros and cons of the proposal. This reflects a deep understanding of the implications for our DAO's sustainability, member engagement, and the potential risks involved.
+* Neutral Stance: A significant portion of the feedback seems to lean towards a neutral stance, indicating that while there are potential benefits to the proposal, there are also legitimate concerns that cannot be overlooked.
+
+Given the nature of the feedback, which is somewhat balanced with a tendency towards neutrality, we believe the best course of action is to proceed with the formal DAO voting process. This democratic approach ensures that every member's voice is heard and that the decision reflects the collective will of our community.
+
+Following the community review, the team has made adjustments to the voting topic as below.
+
+* Subject: Should Numbers redirect unsuccessful DAO proposal stakes to the treasury?
+* Agree: I want Numbers to redirect unsuccessful DAO proposal stakes to the treasury.
+* Disagree: I would like to keep the current process (unsuccessful DAO proposal stakes to be burned).
+
+The 6th meeting and voting session of the Numbers DAO will take place from January 24th to January 26th, 2024.
+
+***
 ## #6 Migration of Liquidity to PancakeSwap V3
 
 | **# of Community Member's Comments** | 8 |
@@ -28,7 +84,7 @@ Currently NUM is available in both UniSwap(ERC-20) and PancakeSwap V2 (BEP-20), 
 
 ### Response from Numbers Protocol
 
-It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic. Migration of Liquidity is an easy decision, and we are honored to have the community's insightful feedback for it.
+It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic. Migration of Liquidity is not an easy decision, and we are honored to have the community's insightful feedback for it.
 
 * **Regarding Fragmented Liquidity**
 
@@ -38,7 +94,7 @@ Originally we established liquidity on both Ethereum and BNB Chain to build a he
 
 "Hi Kai, thanks for your input. For now you can trade Mainnet NUM on Gate.io and Lbank. We are exploring some other option too, we'll announce to the community when we have the concrete date, please don't worry." - Steffdarz
 
-The timeline for this migration is expected to happen on Mid November 2023, we will set up a announcement in the near future with more details on this decision.
+The timeline for this migration is expected to happen on ~Mid November 2023~ Mid December 2023, we will set up a announcement in the near future with more details on this decision.
 
 ***
 
