@@ -61,7 +61,7 @@ Major Quarterly Goals
    * Refinement of Capture Dashboard & Capture Eye: Upgrade the Capture Dashboard and Capture Eye functionalities, focusing on user-friendliness, onboarding ease, and responsive design based on user feedback.
    * Supporting Personalize Handle on Numbers Mainnet: Introduce unique personalized handles on the Numbers Mainnet for an individualized user experience.
    * Brand Visibility: Launch a worldwide marketing push and actively participate in key tech and art events to amplify Numbers Protocol's brand presence.
-   * Update 2024 yearly goal and 2023 Q1 Roadmap
+   * Update 2024 yearly goal and 2024 Q1 Roadmap
 
 ***
 
