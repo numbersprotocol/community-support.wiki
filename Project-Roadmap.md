@@ -83,7 +83,7 @@ Major Quarterly Goals
      - As we share our achievements and progress, we also would like to give you a transparent update on one of our key roadmap items for Q4 2023. The Personalized Handle on Numbers Mainnet is currently under active development. We are committed to ensuring the highest quality and performance for this feature, and as such, it is not yet ready for release. We understand the anticipation and excitement surrounding this development, and we assure you that our team is working diligently to bring you the best possible outcome. We believe in delivering products that not only meet but exceed your expectations.
 
    * Update 2024 yearly goal and 2024 Q1 Roadmap
-     - The yearly goal and 2024 Q1 Roadmap will be released by the end of January.
+     - The yearly goal and 2024 Q1 Roadmap will be released in early Feb.
 
 ***
 
