@@ -57,11 +57,33 @@ Major Quarterly Goals
 
  * Q4
    * Global Expansion & Strategic Partnerships: Extend provenance services globally while partnering with major platforms, tech giants, and educational institutions to bolster the Numbers Protocol ecosystem.
+     - [Team up with #Fairpicture for the 9th #FairTalk](https://twitter.com/numbersprotocol/status/1712815449073684839)
+     - [Collaborated with Songwriters of North America (SONA)](https://twitter.com/numbersprotocol/status/1717556853734101167)
+     - [A Poetic Voice Bridging Cultures on Capture Cam](https://www.numbersprotocol.io/blog/a-poetic-voice-bridging-cultures-on-capture-cam)
+     - [Create C2PA Injected Files Easily with Numbers Protocol](https://www.numbersprotocol.io/blog/create-c2pa-injected-files)
+     - [Harmonizing Innovation: A Dialogue with Autumn and Chris on Music: AI, Rights, and Creativity](https://www.numbersprotocol.io/blog/music-ai-rights-and-creativity)
+     - [Joining NVIDIA Inception Program](https://x.com/numbersprotocol/status/1725499025456251143?s=20)
+
    * Enhanced Web3 & AI Integration: Fortify security with Web3 enhancements and ensure digital creation integrity by merging AI technologies with provenance verification.
+     - [Understanding ERC-7053 – The Mechanism for Indexing Digital Media History and Searching](https://www.numbersprotocol.io/blog/understanding-erc-7053-the-mechanism-for-indexing-digital-media-history-and-searching)
+     - [ERC-7517: Content Consent for AI/ML Data Mining](https://eips.ethereum.org/EIPS/eip-7517)
+
    * Refinement of Capture Dashboard & Capture Eye: Upgrade the Capture Dashboard and Capture Eye functionalities, focusing on user-friendliness, onboarding ease, and responsive design based on user feedback.
-   * Supporting Personalize Handle on Numbers Mainnet: Introduce unique personalized handles on the Numbers Mainnet for an individualized user experience.
+     - [How to Customize Your Profile Information on Capture Cam](https://www.numbersprotocol.io/blog/how-to-customize-your-profile-information-on-capture-cam)
+     - [All about Capture : Capture Product Suite - Capture Cam](https://www.numbersprotocol.io/blog/all-about-capture-capture-product-suite-capture-cam)
+     - [Release the Capture pricing plan](https://twitter.com/numbersprotocol/status/1742907491531559011)
+   
    * Brand Visibility: Launch a worldwide marketing push and actively participate in key tech and art events to amplify Numbers Protocol's brand presence.
+     - [From Blockchains to Bright Lights: Numbers Protocol Takes on Times Square](https://www.numbersprotocol.io/blog/from-blockchains-to-bright-lights-numbers-protocol-takes-on-times-square)
+     - [Protecting Creativity in the Age of AI](https://protectingcreativity.numbersprotocol.io/)
+     - [Numbers has been selected for #Tech4TrustSeason5](https://twitter.com/numbersprotocol/status/1709931449867235433)
+     - [Numbers Protocol has been selected as one of the top 50 startups for the 4YFN Awards 2024](https://twitter.com/numbersprotocol/status/1721843607861383279)
+
+   * Supporting Personalize Handle on Numbers Mainnet: Introduce unique personalized handles on the Numbers Mainnet for an individualized user experience.
+     - As we share our achievements and progress, we also would like to give you a transparent update on one of our key roadmap items for Q4 2023. The Personalized Handle on Numbers Mainnet is currently under active development. We are committed to ensuring the highest quality and performance for this feature, and as such, it is not yet ready for release. We understand the anticipation and excitement surrounding this development, and we assure you that our team is working diligently to bring you the best possible outcome. We believe in delivering products that not only meet but exceed your expectations.
+
    * Update 2024 yearly goal and 2024 Q1 Roadmap
+     - The yearly goal and 2024 Q1 Roadmap will be released by the end of January.
 
 ***
 
