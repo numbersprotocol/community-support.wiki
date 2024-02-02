@@ -1,6 +1,17 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2024-01-24
+* Subject ID: 6
+* Subject: Should Numbers redirect unsuccessful DAO proposal stakes to the treasury?
+* Results:
+  - Agree: 31 (83.8%)
+  - Disagree: 6 (16.2%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0xE50a425981e0eA60C1dC8A502CC4f80dd643F66A?tab=transactions)
+  - [Disagree](https://mainnet.num.network/address/0x3310525d96a4fAD0020e7E631990f6378A8BF808?tab=transactions)
+* Summary: [The 6th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/360)
+
 ### 2023-10-12
 * Subject ID: 5
 * Subject: Should Numbers allocate a portion of Team Token to the Ecosystem?
