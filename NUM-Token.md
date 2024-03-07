@@ -29,7 +29,7 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
 
 * Event: 2402 unlock
 * Distribution Capture:
-    1. [`bafybeib4gflbvxbcbkkguiuftka2kk75txaxtbace5axd7bznthtw6idqu`](https://verify.numbersprotocol.io/asset-profile?nid=bafybeib4gflbvxbcbkkguiuftka2kk75txaxtbace5axd7bznthtw6idqu), mainnet
+    1. [`bafkreia5lsxom5hkurdnxfgsto6gozeghycaug7e4qwtijtppmn4xogt4e`](https://verify.numbersprotocol.io/asset-profile?nid=bafkreia5lsxom5hkurdnxfgsto6gozeghycaug7e4qwtijtppmn4xogt4e), mainnet
     2. [`bafkreie523xw43w374b34bn6eijtreav2slovomrmwvifh3ef7yp6zgsf4`](https://verify.numbersprotocol.io/asset-profile?nid=bafkreie523xw43w374b34bn6eijtreav2slovomrmwvifh3ef7yp6zgsf4), Ethereum
 * Minting transactions:
 
