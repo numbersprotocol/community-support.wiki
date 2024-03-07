@@ -25,6 +25,35 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
+### 2024-03-07
+
+* Event: 2402 unlock
+* Distribution Capture:
+    1. [`bafybeib4gflbvxbcbkkguiuftka2kk75txaxtbace5axd7bznthtw6idqu`](https://verify.numbersprotocol.io/asset-profile?nid=bafybeib4gflbvxbcbkkguiuftka2kk75txaxtbace5axd7bznthtw6idqu), mainnet
+    2. [`bafkreie523xw43w374b34bn6eijtreav2slovomrmwvifh3ef7yp6zgsf4`](https://verify.numbersprotocol.io/asset-profile?nid=bafkreie523xw43w374b34bn6eijtreav2slovomrmwvifh3ef7yp6zgsf4), Ethereum
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0x09c7f0daa2526e490c5a6a9a3a993103e4134527612e21cac9e9b6e1c4104c64`](https://mainnet.num.network/tx/0x09c7f0daa2526e490c5a6a9a3a993103e4134527612e21cac9e9b6e1c4104c64) | 14,821,111 |
+   | Total | 14,821,111 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 0% | 0 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | Vesting: 22.5% on month 7, 13, 16, 19 |
+    | Liquidity | 0% | 0 | Vesting: 5.2% monthly for the second year |
+    | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 2% monthly starting from the second year until all tokens are distributed |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 2.78% | 4,861,111 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
+
 ### 2024-02-05
 
 * Event: 2401 unlock
@@ -53,7 +82,6 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
     Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
 
 * Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
-
 
 ### 2024-01-07
 
