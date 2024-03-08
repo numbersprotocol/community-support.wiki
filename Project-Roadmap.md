@@ -100,6 +100,7 @@ Major Quarterly Goals
 
    * Update 2024 yearly goal and 2024 Q1 Roadmap
      - The yearly goal and 2024 Q1 Roadmap will be released in early Feb.
+     - Released semiannually roadmap on 8th Mar. 2024.
 
 ***
 
