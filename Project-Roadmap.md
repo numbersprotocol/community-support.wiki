@@ -7,12 +7,12 @@ Starting from 2024, since our network and products have transitioned to the scal
 
 Major Semiannually Goals
  * S1
-  * Expand User Base and Market Penetration: Extensive marketing and business development to onboard more news media companies into Numbers Protocol ecosystem.
-  * Public awareness and Election campaigns: Launch more election campaigns in as many countries as possible to educate the public on the importance of digital provenance in maintaining a fair electoral process and highlight how blockchain can safeguard against misinformation.
-  * Capture as the go-to C2PA resource for everyone: Acquire news media and more industries in the C2PA community to adopt Capture. Highlighting Capture as "C2PA Plus" by adding blockchain integration as additional layers of security and permanence beyond C2PA's standard.
-  * Strategic Partnerships and Collaborations: Strengthen ties with existing partners & establish new partnerships in different sectors such as AIs, creative communities & NFT marketplaces.
-  * Update long-term roadmap.
-  * Update 2024S2 roadmap.
+   * Expand User Base and Market Penetration: Extensive marketing and business development to onboard more news media companies into Numbers Protocol ecosystem.
+   * Public awareness and Election campaigns: Launch more election campaigns in as many countries as possible to educate the public on the importance of digital provenance in maintaining a fair electoral process and highlight how blockchain can safeguard against misinformation.
+   * Capture as the go-to C2PA resource for everyone: Acquire news media and more industries in the C2PA community to adopt Capture. Highlighting Capture as "C2PA Plus" by adding blockchain integration as additional layers of security and permanence beyond C2PA's standard.
+   * Strategic Partnerships and Collaborations: Strengthen ties with existing partners & establish new partnerships in different sectors such as AIs, creative communities & NFT marketplaces.
+   * Update long-term roadmap.
+   * Update 2024S2 roadmap.
 
 ***
 
