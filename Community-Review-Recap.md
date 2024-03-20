@@ -1,4 +1,69 @@
 # Community Review Recap
+## #8 Pre-discussion: 7th NumbersDAO voting topic community review
+
+| **# of Comments** | 18 |
+| :--------  | :------------ |
+| **# of Participants** | 17 |
+| Community Member with most Comments | daredevil88716 |
+
+### Topics Covered:
+* **Archiving Controversial Events Happenings Around The World and Grant Funding**  
+
+Currently, [Numbers Archive](http://archive.numbersprotocol.io/) has been steering clear of controversial topics to maintain neutrality and avoid any political stance that may accompany them. This community review discusses the possibility of Numbers Archive to take on more diverse and possibly controversial events in order to enhance more participation, while still striving to maintain neutrality. 
+
+**Pros of the proposal**
+* Increased Engagement: Controversial topics often drive higher engagement, leading to more active community discussions and content creation.
+* Diverse Perspectives: This initiative can position Numbers as a platform for a wide spectrum of views, attracting users from various backgrounds.
+* Media Attention: The bold move to archive controversial content could garner media interest, increasing visibility and user acquisition.
+* Community Growth: Grants for archiving such content can incentivize new and existing users to contribute, fostering community growth.
+
+
+**Cons of the proposal**
+* Content Moderation: Ensuring the content aligns with legal standards and community guidelines will be crucial.
+* Reputational Risk: Handling sensitive or controversial topics may pose reputational risks if not managed properly.
+* Polarization: There's a potential for increased polarization within the community over differing viewpoints.
+* Resource Allocation: Efficient allocation and management of grants will be necessary to ensure the success of this initiative.
+
+### Highlighted view from the community
+"Increased user engagement with controversial topics is a great point but How will Numbers ensure efficient grant allocation for controversial content?" - daredevil8871
+
+"For the grants, we should have transparent criteria for evaluating proposals based on things like the event's significance, diversity of perspectives, and quality. Community voting could be one way to allocate grants in a decentralized way. My main concern would be the potential for backlash or reputation risks if this isn't handled carefully. So a solid crisis communications plan is key. But even more importantly, fostering an environment of respectful dialogue where different views can be explored productively." - TylerDylan
+
+"What are the measures put in place to make it sustainable and free of political control? I'll suggest we leave out setting grants" - emmerson121
+
+"To mitigate risks, it's crucial to establish strict criteria for acceptable controversial proposals. These guidelines would ensure content management and reduce the potential for reputational damage. We can begin with a well-defined set of standards and gradually expand or revise them as the project evolves." - doanthekhiem
+
+"Diving into controversial stuff could bring lots of new folks to Numbers Protocol. Grants for community contributions sound cool too. But, gotta keep things in check. Clear rules, a team checking things before saving them, and a fair way to appeal rejections would keep things respectful. When handing out grants, let's keep it fair with easy-to-understand rules about the event's importance and having different points of view." - Tukymakesmusic
+
+### Response from Numbers Protocol
+Thank you all for your thoughtful and insightful contributions during our pre-discussion on this proposal. We deeply appreciate your thoughts, there are so many amazing comments and insights from the community, we apologize for being unable to highlight all of it. It's encouraging to see such active participation and diverse viewpoints from our community members.
+
+We have carefully reviewed the comments and here’s our observations from the discussion:
+* Majority of the community agreed on this proposal, considering the many positive outcomes this proposal could bring.
+* Many of the community members voiced questions and concerns about the grant funding, some even suggested skipping it altogether.
+* A significant portion of the feedback talks about establishing strict criteria for the proposed controversial archive, and requested more thoughts on the measure to put in place in order to make it free of political stance. 
+
+It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic.
+
+* Regarding grant funding
+
+To ensure grants are allocated effectively and used prudently, we require applicants to submit a clear budget outline, emphasizing documentation, data collection, and local support expenses. This policy is designed to direct funds towards essential project activities like content gathering and technical assistance, excluding personal stipends to ensure the grant enhances project development. Acceptable expenses may include essential reporting needs, such as travel and fees for local support (translators, drivers), ensuring a transparent and focused allocation of funds.
+To further ensure the responsible use of funds, the Numbers Protocol is considering dividing grant distribution into different phases, with the specifics to be discussed further. This approach aims to encourage thorough planning and execution of projects, guaranteeing that grants are directed to projects genuinely dedicated to documenting diverse historical narratives effectively and responsibly.
+
+* Regarding the topic event selection criteria and measures to put in place
+
+The selection criteria will be prioritizing events that hold significant historical importance or have had a notable impact on society. We’ll also implement a transparent and objective selection process for deciding which controversial events to archive, possibly involving several experts on the topic.
+Selected archived content then will be presented from multiple perspectives. This could involve including diverse sources, viewpoints, and narratives to provide a comprehensive understanding of the event without favoring any particular political stance.
+
+Following the community review, the team has made adjustments to the voting topic as below.
+
+* Subject: Should Numbers open for controversial archive proposals from the community, and set grants for it?
+* Agree: I want Numbers to open for controversial archive proposals from the community and set grants for it.
+* Disagree: I want Numbers to open for controversial archive proposals but not provide grants for it to make it sustainable and free of political control (avoid controversial topic for Numbers archive).
+
+The 7th meeting and voting session of the Numbers DAO will take place from April 23th to April 25th, 2024.
+
+***
 ## #7 Pre-discussion: 6th NumbersDAO voting topic community review
 
 | **# of Community Member's Comments** | 11 |
