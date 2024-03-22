@@ -59,7 +59,7 @@ Following the community review, the team has made adjustments to the voting topi
 
 * Subject: Should Numbers open for controversial archive proposals from the community, and set grants for it?
 * Agree: I want Numbers to open for controversial archive proposals from the community and set grants for it.
-* Disagree: I want Numbers to open for controversial archive proposals but not provide grants for it to make it sustainable and free of political control (avoid controversial topic for Numbers archive).
+* Disagree: I want Numbers to open for controversial archive proposals but not provide grants for it to make it sustainable and free of political control.
 
 The 7th meeting and voting session of the Numbers DAO will take place from April 23th to April 25th, 2024.
 
