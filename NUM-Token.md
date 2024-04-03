@@ -839,7 +839,7 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
   * NUM Token price: 0.052 USD
   * Capture Credit price: 0.078 USD
 
-## [Asset & Deflationary Token Economy/Burn & Buyback](https://medium.com/numbers-protocol/numbers-protocol-asset-deflationary-token-economy-aeb0336e3711) (updated 2 Oct 2022)
+## [Asset & Deflationary Token Economy/Burn & Buyback](https://medium.com/numbers-protocol/numbers-protocol-asset-deflationary-token-economy-aeb0336e3711)
 
 [Burn & Buy-Back Report: Q1 2022](https://medium.com/numbers-protocol/burn-buy-back-report-march-2022-a8ba83a23f2)   
 The Numbers team completed the 1st round of its Burn & Buy-Back plan on March 28, 2022 . A total of 2,542,129 NUM was removed from circulation.
