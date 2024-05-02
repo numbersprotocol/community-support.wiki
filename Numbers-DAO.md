@@ -1,6 +1,17 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2024-04-23
+* Subject ID: 7
+* Subject: Should Numbers open for controversial archive proposals from the community, and set grants for it?
+* Results:
+  - Agree: 31 (75.6%)
+  - Disagree: 10 (24.4%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0x4AFD4438D5CA16FD0952C484D122da9f22C65921)
+  - [Disagree](https://mainnet.num.network/address/0x940Bc9c8825301E3ba31508388a21faabDF97a8a)
+* Summary: [The 7th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/371)
+
 ### 2024-01-24
 * Subject ID: 6
 * Subject: Should Numbers redirect unsuccessful DAO proposal stakes to the treasury?
