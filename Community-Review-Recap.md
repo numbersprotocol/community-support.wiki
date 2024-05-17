@@ -31,18 +31,21 @@ Reflecting on past discussions and the DAO's trajectory, we notice a significant
 
 ### Highlighted view from the community
 "Recommendations:
-Gradual Rollout: Implement the changes in a phased manner to assess their impact and make adjustments as needed.
-Clear Timeline: Establish a clear timeline for implementing the changes to ensure a smooth transition.
-Incentives: Consider introducing additional incentives for participants in the DAO voting room to encourage more active engagement.
-Regular Review: Regularly review and assess the effectiveness of the changes to ensure they align with the community's evolving needs and goals.
-Mentorship Program: Introduce a mentorship program for new participants to help them understand the DAO voting process and encourage more informed decision-making.
-Community Recognition: Develop a community engagement program to recognize and reward active participants and contributors.
-Transparency and Accountability: Explore ways to increase transparency and accountability in the DAO voting process to build trust and confidence among participants.
+* Gradual Rollout: Implement the changes in a phased manner to assess their impact and make adjustments as needed.
+* Clear Timeline: Establish a clear timeline for implementing the changes to ensure a smooth transition.
+* Incentives: Consider introducing additional incentives for participants in the DAO voting room to encourage more active engagement.
+* Regular Review: Regularly review and assess the effectiveness of the changes to ensure they align with the community's evolving needs and goals.
+* Mentorship Program: Introduce a mentorship program for new participants to help them understand the DAO voting process and encourage more informed decision-making.
+* Community Recognition: Develop a community engagement program to recognize and reward active participants and contributors.
+* Transparency and Accountability: Explore ways to increase transparency and accountability in the DAO voting process to build trust and confidence among participants.
 " - [galason](https://github.com/galason)
 
 "Over all the proposal a lot of positive aspects that is increasing the community involvement lowering the barrier to entry this will over all help in the governance of numbers protocol. Meanwhile there are a few negative, the old users who have brought the the CAPTCHA either by staking or burning how would it impact the existing members. Overall there are more pros , great initiative!" - [Lasheron](https://github.com/Lasheron)
+
 "I think it's a great way to increase the adoption of NUM token to ease owning CAPTCHA for more interactive from the community to help build a great decentralized DAO and to increase the usage of NUM token for staking and or BURN to increase the value and the purpose of the CAPTCHA. Great idea.Note: If you can make a purpose of collecting more type of CAPTCHA and getting the full collection of CAPTCHA,for different cause and interaction with the project." - [Cryptoguy86](https://github.com/Cryptoguy86)
+
 "Extending the staking duration for the Snow tier might be a positive step towards ensuring long-term commitment from participants. However, it's worth exploring if there are alternative solutions that achieve the same goal without potentially discouraging participation. Also Consider a tiered burn structure for the Pebble tier. This could incentivize users to burn more $NUM for faster access while providing a lower burn option for budget-conscious users." - [Profkingkeys](https://github.com/Profkingkeys)
+
 "One thing I like about numbers team is listening to the community. Well this is a nice innovation that will lead to more people embracing the opportunity and participating in the event, so I support it 👍" - [Bikso1](https://github.com/Bikso1)
 
 ### Response from Numbers Protocol
