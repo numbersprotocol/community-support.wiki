@@ -1,4 +1,82 @@
 # Community Review Recap
+## #9 Pre-discussion: 8th NumbersDAO voting topic community review
+
+| **# of Comments** | 36 |
+| :--------  | :------------ |
+| **# of Participants** | 32 |
+| Community Member with most Comments | daredevil88716 |
+
+### Topics Covered:
+* **Revising CAPTCHA Requirements in NumbersDAO**  
+
+Reflecting on past discussions and the DAO's trajectory, we notice a significant portion of the community still haven't owned a CAPTCH-A. In our pursuit of greater inclusivity and active participation in Numbers DAO, we believe a bit of change to the CAPTCH-A acquisition requirement is necessary. This community review is proposed to discuss how we can effectively lower the entry barrier for new and existing members.
+
+**Proposed Changes :**
+1. Pebble Tier Changes :
+  * Option to stake (30 days) or burn.
+  * Stake 1,000 NUM or burn 200 NUM for Pebble access.
+
+2. Snow Tier Adjustments :
+  * Eliminate whitelist requirements.
+  * Reduce staking amount from 5,000 to 3,000 NUM.
+  * Decrease burn requirement from 5,000 to 1,000 NUM.
+  * Extend stake duration from 30 to 60 days.
+
+
+**Rationale Behind the Changes:**
+1. The current model offers little incentive for obtaining Pebble. By introducing a staking option, we provide a more accessible path for community interaction in the DAO voting room.
+2. Adjusting Snow tier requirements is aimed at encouraging broader participation. Lowering the financial threshold should attract a more diverse group of stakeholders.
+3. Eliminating whitelist requirements for Snow will encourage new members to participate in Numbers DAO and extending the staking duration will ensure only a dedicated community member with long-term vision will be able to participate in the voting process.
+
+
+### Highlighted view from the community
+"Recommendations:
+Gradual Rollout: Implement the changes in a phased manner to assess their impact and make adjustments as needed.
+Clear Timeline: Establish a clear timeline for implementing the changes to ensure a smooth transition.
+Incentives: Consider introducing additional incentives for participants in the DAO voting room to encourage more active engagement.
+Regular Review: Regularly review and assess the effectiveness of the changes to ensure they align with the community's evolving needs and goals.
+Mentorship Program: Introduce a mentorship program for new participants to help them understand the DAO voting process and encourage more informed decision-making.
+Community Recognition: Develop a community engagement program to recognize and reward active participants and contributors.
+Transparency and Accountability: Explore ways to increase transparency and accountability in the DAO voting process to build trust and confidence among participants.
+" - [galason](https://github.com/galason)
+
+"Over all the proposal a lot of positive aspects that is increasing the community involvement lowering the barrier to entry this will over all help in the governance of numbers protocol. Meanwhile there are a few negative, the old users who have brought the the CAPTCHA either by staking or burning how would it impact the existing members. Overall there are more pros , great initiative!" - [Lasheron](https://github.com/Lasheron)
+"I think it's a great way to increase the adoption of NUM token to ease owning CAPTCHA for more interactive from the community to help build a great decentralized DAO and to increase the usage of NUM token for staking and or BURN to increase the value and the purpose of the CAPTCHA. Great idea.Note: If you can make a purpose of collecting more type of CAPTCHA and getting the full collection of CAPTCHA,for different cause and interaction with the project." - [Cryptoguy86](https://github.com/Cryptoguy86)
+"Extending the staking duration for the Snow tier might be a positive step towards ensuring long-term commitment from participants. However, it's worth exploring if there are alternative solutions that achieve the same goal without potentially discouraging participation. Also Consider a tiered burn structure for the Pebble tier. This could incentivize users to burn more $NUM for faster access while providing a lower burn option for budget-conscious users." - [Profkingkeys](https://github.com/Profkingkeys)
+"One thing I like about numbers team is listening to the community. Well this is a nice innovation that will lead to more people embracing the opportunity and participating in the event, so I support it 👍" - [Bikso1](https://github.com/Bikso1)
+
+### Response from Numbers Protocol
+Thank you all for your thoughtful and insightful contributions during our pre-discussion on this proposal. We deeply appreciate your thoughts, there are so many amazing comments and insights from the community, we apologize for being unable to highlight all of it. It's encouraging to see such active participation and diverse viewpoints from our community members.
+
+We have carefully reviewed the comments and here’s our observations from the discussion:
+* This topic received unanimous agreement amongst the community, emphasizing on the growth of Numbers DAO should this proposal be approved.
+* Some community members show concern on earlier members of Numbers DAO who have received their CAPTCH-A before this change.
+* Some also suggested the next step for smoother transition of the process once this topic is passed.
+
+It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic.
+
+* Regarding recommendations of the process
+
+We’re very thankful for the suggestion, we’ll be sure to consider these recommendations and put the community first in our mind when and if the changes are applied.
+
+* Regarding old CAPTCH-A owners
+
+Most of the CAPTCH-A owners get their CAPTCH-A through staking and whitelisting, we believe the old CAPTCH-A owners would not feel left out having more Numbers DAO member joining in the governance process.
+
+* Regarding the suggestion of collecting more type of CAPTCH-A per users
+
+This is indeed a very interesting addition to the CAPTCH-A use case, as for now, the Numbers CAPTCH-A is fully dedicated to Governance in the Numbers DAO, but we’ll keep in mind to include more perks of having each CAPTCH-A so that users will be more inclined to collect different types of CAPTCH-As.
+
+Following the community review, the team has made adjustments to the voting topic as below.
+
+* Subject: Should Numbers change the CAPTCH-A acquisition rule according to the DAO Agenda Proposal?
+* Agree: I want Numbers to change the CAPTCH-A acquisition rule according to the proposal.
+* Disagree: I want Numbers to keep the current CAPTCH-A acquisition rule.
+
+The 8th meeting and voting session of the Numbers DAO is scheduled to take place from July 2nd to July 4th, 2024.
+
+
+***
 ## #8 Pre-discussion: 7th NumbersDAO voting topic community review
 
 | **# of Comments** | 18 |
