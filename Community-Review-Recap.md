@@ -48,6 +48,7 @@ Reflecting on past discussions and the DAO's trajectory, we notice a significant
 
 "One thing I like about numbers team is listening to the community. Well this is a nice innovation that will lead to more people embracing the opportunity and participating in the event, so I support it 👍" - [Bikso1](https://github.com/Bikso1)
 
+
 ### Response from Numbers Protocol
 Thank you all for your thoughtful and insightful contributions during our pre-discussion on this proposal. We deeply appreciate your thoughts, there are so many amazing comments and insights from the community, we apologize for being unable to highlight all of it. It's encouraging to see such active participation and diverse viewpoints from our community members.
 
@@ -58,17 +59,21 @@ We have carefully reviewed the comments and here’s our observations from the d
 
 It is important to us (Numbers team) that we build the project in collaboration with the community so we appreciate the feedback we received for this topic.
 
+
 * Regarding recommendations of the process
 
 We’re very thankful for the suggestion, we’ll be sure to consider these recommendations and put the community first in our mind when and if the changes are applied.
+
 
 * Regarding old CAPTCH-A owners
 
 Most of the CAPTCH-A owners get their CAPTCH-A through staking and whitelisting, we believe the old CAPTCH-A owners would not feel left out having more Numbers DAO member joining in the governance process.
 
+
 * Regarding the suggestion of collecting more type of CAPTCH-A per users
 
 This is indeed a very interesting addition to the CAPTCH-A use case, as for now, the Numbers CAPTCH-A is fully dedicated to Governance in the Numbers DAO, but we’ll keep in mind to include more perks of having each CAPTCH-A so that users will be more inclined to collect different types of CAPTCH-As.
+
 
 Following the community review, the team has made adjustments to the voting topic as below.
 
