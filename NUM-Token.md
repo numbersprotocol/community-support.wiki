@@ -987,7 +987,10 @@ Numbers team completed the 7th quarterly Burn & Buy-Back plan on Oct. 1, 2023. A
 Numbers team completed the 8th quarterly Burn & Buy-Back plan on Feb. 1, 2024. A total of 6,000,377 NUM has been removed from circulation.
 
 [Burn & Buy-Back Report: Q1 2024](https://medium.com/numbers-protocol/burn-buy-back-report-q1-2024-76b23f36c7eb)   
-Numbers team completed the 8th quarterly Burn & Buy-Back plan on Mar. 31, 2024. A total of 6,000,000 NUM has been removed from circulation.
+Numbers team completed the 9th quarterly Burn & Buy-Back plan on Mar. 31, 2024. A total of 6,000,000 NUM has been removed from circulation.
+
+[Burn & Buy-Back Report: Q2 2024](https://numbersprotocol.medium.com/burn-buy-back-report-q2-2024-22fa66a9ada3)   
+Numbers team completed the 10th quarterly Burn & Buy-Back plan on Jul. 02, 2024. A total of 6,000,251 NUM has been removed from circulation.
 
 ***
 
