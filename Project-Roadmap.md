@@ -43,6 +43,7 @@ Major Semiannually Goals (Updated on 2024.7.5)
      * Updated on 2024.7.5
 
 
+
  * 2024 S2
    * Strategic Enhancement & Market expansion : Deepen existing market presence in Asia and Europe, and participate in more global conferences, webinars, and panels to promote the importance of provenance.
    * Enhance AI Platform Synergies : Utilize the Creative Origin Alliance to promote responsible AI practices, and work with regulatory bodies to advocate for and contribute to the development of AI regulations.
@@ -52,6 +53,8 @@ Major Semiannually Goals (Updated on 2024.7.5)
 ***
 
 This roadmap is updated on a semi-yearly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
+
+
 
 ## 2023
 ### Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms who are looking for assuring provenance for their creations.
