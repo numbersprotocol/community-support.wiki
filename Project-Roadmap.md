@@ -11,30 +11,21 @@ Major Semiannually Goals (Updated on 2024.7.5)
      * New onboard news media in 24S1: 5 News Media, including SETN, PTS, Taiwan+, ChinaTimes, and News&Market
 
    * Public awareness and Election campaigns: Launch more election campaigns in as many countries as possible to educate the public on the importance of digital provenance in maintaining a fair electoral process and highlight how blockchain can safeguard against misinformation.
-     * Taiwan 2024: https://votetw2024.numbersprotocol.io/ 
-      -[China bombards Taiwan with fake news ahead of election](https://www.politico.eu/article/china-bombards-taiwan-with-fake-news-ahead-of-election/)
-      -[Numbers Protocol’s Blockchain Initiative for Taiwan’s Presidential Election](https://www.cointrust.com/market-news/numbers-protocols-blockchain-initiative-for-taiwans-presidential-election)
-      -[New blockchain verification tool to help fight the use of deep fakes in elections](https://www.journalism.co.uk/news/new-blockchain-verification-tool-to-help-fight-the-use-of-deep-fakes-in-elections/s2/a1107485/)
-      -[Numbers Protocol Helps Governments Turn to Blockchain to Ensure Public Access and Provenance](https://www.decential.io/articles/numbers-protocol-helps-governments-turn-to-blockchain-to-ensure-public-access-and-provenance)  
-     * Indonesia 2024: https://voteid2024.numbersprotocol.io/ 
-      -[Numbers Protocol Hadirkan Solusi Berita Terpercaya untuk Masyarakat](https://www.cnnindonesia.com/gaya-hidup/20240204150110-307-1058311/numbers-protocol-hadirkan-solusi-berita-terpercaya-untuk-masyarakat)
-      -[Perusahaan Blockchain Ini Bantu Media di Indonesia Lawan Disinformasi Pemilu](https://swa.co.id/swa/trends/perusahaan-blockchain-ini-bantu-media-di-indonesia-lawan-disinformasi-pemilu)
-      -[Libatkan Jurnalis Foto, Teknologi Blockchain Pastikan Kredibilitas Konten Pemilu](https://www.tribunnews.com/techno/2024/02/08/libatkan-jurnalis-foto-teknologi-blockchain-pastikan-kredibilitas-konten-pemilu)
-     * India 2024: https://votein2024.numbersprotocol.io/ 
-      -[Indian Media's Election Defense: Numbers Protocol vs Disinformation & Deep Fakes](https://www.thequint.com/brandstudio/partner-numbers-protocol-indian-elections)
-      -[Numbers Protocol to Help India Media Fight Disinformation and Deep Fakes During General Election](https://www.aninews.in/news/business/numbers-protocol-to-help-india-media-fight-disinformation-and-deep-fakes-during-general-election20240323142945/)
+     * Taiwan 2024: https://votetw2024.numbersprotocol.io/ ;[China bombards Taiwan with fake news ahead of election](https://www.politico.eu/article/china-bombards-taiwan-with-fake-news-ahead-of-election/);[Numbers Protocol’s Blockchain Initiative for Taiwan’s Presidential Election](https://www.cointrust.com/market-news/numbers-protocols-blockchain-initiative-for-taiwans-presidential-election);[New blockchain verification tool to help fight the use of deep fakes in elections](https://www.journalism.co.uk/news/new-blockchain-verification-tool-to-help-fight-the-use-of-deep-fakes-in-elections/s2/a1107485/);[Numbers Protocol Helps Governments Turn to Blockchain to Ensure Public Access and Provenance](https://www.decential.io/articles/numbers-protocol-helps-governments-turn-to-blockchain-to-ensure-public-access-and-provenance)  
+     * Indonesia 2024: https://voteid2024.numbersprotocol.io/ ;[Numbers Protocol Hadirkan Solusi Berita Terpercaya untuk Masyarakat](https://www.cnnindonesia.com/gaya-hidup/20240204150110-307-1058311/numbers-protocol-hadirkan-solusi-berita-terpercaya-untuk-masyarakat);[Perusahaan Blockchain Ini Bantu Media di Indonesia Lawan Disinformasi Pemilu](https://swa.co.id/swa/trends/perusahaan-blockchain-ini-bantu-media-di-indonesia-lawan-disinformasi-pemilu);[Libatkan Jurnalis Foto, Teknologi Blockchain Pastikan Kredibilitas Konten Pemilu](https://www.tribunnews.com/techno/2024/02/08/libatkan-jurnalis-foto-teknologi-blockchain-pastikan-kredibilitas-konten-pemilu)
+     * India 2024: https://votein2024.numbersprotocol.io/ ;[Indian Media's Election Defense: Numbers Protocol vs Disinformation & Deep Fakes](https://www.thequint.com/brandstudio/partner-numbers-protocol-indian-elections);[Numbers Protocol to Help India Media Fight Disinformation and Deep Fakes During General Election](https://www.aninews.in/news/business/numbers-protocol-to-help-india-media-fight-disinformation-and-deep-fakes-during-general-election20240323142945/)
 
    * Capture as the go-to C2PA resource for everyone: Acquire news media and more industries in the C2PA community to adopt Capture. Highlighting Capture as "C2PA Plus" by adding blockchain integration as additional layers of security and permanence beyond C2PA's standard.
      * Added “C2PA Signing” page on Capture website: https://captureapp.xyz/products/c2pa-signing 
      * Provide clear instructions and tutorials for people who are interested in adopting C2PA with Capture
-      -[Use no-code tools to create and label AI-generated content with C2PA watermark](https://www.numbersprotocol.io/blog/c2pa-series-use-no-code-tools-to-create-and-label-ai-generated-content-with-c2pa-watermark).
-      -[Take True Photo with C2PA Watermark from Mobile Phones](https://www.numbersprotocol.io/blog/take-true-photo-with-c2pa-watermark-from-mobile-phones)
-      -[What is C2PA? Add C2PA Easily with Capture!](https://www.numbersprotocol.io/blog/what-is-c2pa-add-c2pa-easily-with-capture)
-      -[Why Blockchain? Content without C2PA labeling](https://www.numbersprotocol.io/blog/why-blockchain-content-without-c2pa-labelling)
-      -[Add C2PA Label Easily with Capture API](https://www.numbersprotocol.io/blog/add-c2pa-label-easily-with-capture-api)
-      -[C2PA for Gen-AI company and dev with Capture API part 2](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-and-dev-with-capture-api-part-2)
-      -[C2PA for Gen. AI Company & Developers with Capture API - Part.1](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-developers-with-capture-api---part-1)
-      -[C2PA for Music and Video Platforms with Capture API](https://www.numbersprotocol.io/blog/c2pa-for-music-and-video-platforms-with-capture-api)
+      * -[Use no-code tools to create and label AI-generated content with C2PA watermark](https://www.numbersprotocol.io/blog/c2pa-series-use-no-code-tools-to-create-and-label-ai-generated-content-with-c2pa-watermark).
+      * -[Take True Photo with C2PA Watermark from Mobile Phones](https://www.numbersprotocol.io/blog/take-true-photo-with-c2pa-watermark-from-mobile-phones)
+      * -[What is C2PA? Add C2PA Easily with Capture!](https://www.numbersprotocol.io/blog/what-is-c2pa-add-c2pa-easily-with-capture)
+      * -[Why Blockchain? Content without C2PA labeling](https://www.numbersprotocol.io/blog/why-blockchain-content-without-c2pa-labelling)
+      * -[Add C2PA Label Easily with Capture API](https://www.numbersprotocol.io/blog/add-c2pa-label-easily-with-capture-api)
+      * -[C2PA for Gen-AI company and dev with Capture API part 2](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-and-dev-with-capture-api-part-2)
+      * -[C2PA for Gen. AI Company & Developers with Capture API - Part.1](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-developers-with-capture-api---part-1)
+      * -[C2PA for Music and Video Platforms with Capture API](https://www.numbersprotocol.io/blog/c2pa-for-music-and-video-platforms-with-capture-api)
 
    * Strategic Partnerships and Collaborations: Strengthen ties with existing partners & establish new partnerships in different sectors such as AIs, creative communities & NFT marketplaces.
    * Update long-term roadmap.
