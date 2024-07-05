@@ -18,16 +18,17 @@ Major Semiannually Goals (Updated on 2024.7.5)
    * Capture as the go-to C2PA resource for everyone: Acquire news media and more industries in the C2PA community to adopt Capture. Highlighting Capture as "C2PA Plus" by adding blockchain integration as additional layers of security and permanence beyond C2PA's standard.
      * Added “C2PA Signing” page on Capture website: https://captureapp.xyz/products/c2pa-signing 
      * Provide clear instructions and tutorials for people who are interested in adopting C2PA with Capture
-      * -[Use no-code tools to create and label AI-generated content with C2PA watermark](https://www.numbersprotocol.io/blog/c2pa-series-use-no-code-tools-to-create-and-label-ai-generated-content-with-c2pa-watermark).
-      * -[Take True Photo with C2PA Watermark from Mobile Phones](https://www.numbersprotocol.io/blog/take-true-photo-with-c2pa-watermark-from-mobile-phones)
-      * -[What is C2PA? Add C2PA Easily with Capture!](https://www.numbersprotocol.io/blog/what-is-c2pa-add-c2pa-easily-with-capture)
-      * -[Why Blockchain? Content without C2PA labeling](https://www.numbersprotocol.io/blog/why-blockchain-content-without-c2pa-labelling)
-      * -[Add C2PA Label Easily with Capture API](https://www.numbersprotocol.io/blog/add-c2pa-label-easily-with-capture-api)
-      * -[C2PA for Gen-AI company and dev with Capture API part 2](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-and-dev-with-capture-api-part-2)
-      * -[C2PA for Gen. AI Company & Developers with Capture API - Part.1](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-developers-with-capture-api---part-1)
-      * -[C2PA for Music and Video Platforms with Capture API](https://www.numbersprotocol.io/blog/c2pa-for-music-and-video-platforms-with-capture-api)
+      * [Use no-code tools to create and label AI-generated content with C2PA watermark](https://www.numbersprotocol.io/blog/c2pa-series-use-no-code-tools-to-create-and-label-ai-generated-content-with-c2pa-watermark).
+      * [Take True Photo with C2PA Watermark from Mobile Phones](https://www.numbersprotocol.io/blog/take-true-photo-with-c2pa-watermark-from-mobile-phones)
+      * [What is C2PA? Add C2PA Easily with Capture!](https://www.numbersprotocol.io/blog/what-is-c2pa-add-c2pa-easily-with-capture)
+      * [Why Blockchain? Content without C2PA labeling](https://www.numbersprotocol.io/blog/why-blockchain-content-without-c2pa-labelling)
+      * [Add C2PA Label Easily with Capture API](https://www.numbersprotocol.io/blog/add-c2pa-label-easily-with-capture-api)
+      * [C2PA for Gen-AI company and dev with Capture API part 2](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-and-dev-with-capture-api-part-2)
+      * [C2PA for Gen. AI Company & Developers with Capture API - Part.1](https://www.numbersprotocol.io/blog/c2pa-for-gen-ai-company-developers-with-capture-api---part-1)
+      * [C2PA for Music and Video Platforms with Capture API](https://www.numbersprotocol.io/blog/c2pa-for-music-and-video-platforms-with-capture-api)
 
    * Strategic Partnerships and Collaborations: Strengthen ties with existing partners & establish new partnerships in different sectors such as AIs, creative communities & NFT marketplaces.
+      * 112 new business development leads have been built, 25 partners signed MOUs, and 12 are in the integration process.
    * Update long-term roadmap.
      * Updated on 2024.7.5
    * Update 2024S2 roadmap.
