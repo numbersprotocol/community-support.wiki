@@ -6,7 +6,7 @@ Starting from 2024, since our network and products have transitioned to the scal
 ### Yearly Goal: Leading provenance infrastructure in AI and creator economy.
 
 Major Semiannually Goals (Updated on 2024.7.5)
- * S1
+ * 2024 S1
    * Expand User Base and Market Penetration: Extensive marketing and business development to onboard more news media companies into Numbers Protocol ecosystem.
      * New onboard news media in 24S1: 5 News Media, including SETN, PTS, Taiwan+, ChinaTimes, and News&Market
 
@@ -42,9 +42,16 @@ Major Semiannually Goals (Updated on 2024.7.5)
    * Update 2024S2 roadmap.
      * Updated on 2024.7.5
 
+
+ * 2024 S2
+   * Strategic Enhancement & Market expansion : Deepen existing market presence in Asia and Europe, and participate in more global conferences, webinars, and panels to promote the importance of provenance.
+   * Enhance AI Platform Synergies : Utilize the Creative Origin Alliance to promote responsible AI practices, and work with regulatory bodies to advocate for and contribute to the development of AI regulations.
+   * Strengthen Creativity Industry Partnerships: Establish more partnerships with major art institutions, film and music industries, and content creation platforms.
+   * Extend NUM Ecosystem & Provenance Verification Services: Expand NUM token utility with new business models, and enhance the Capture Eye service with increased integration in news media.
+
 ***
 
-This roadmap is updated on a quarterly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
+This roadmap is updated on a semi-yearly basis. The team does our best to follow the schedule, but please understand that we are also responsive to keep the development flexible. 
 
 ## 2023
 ### Yearly Goal: Establish Numbers Protocol as the top 1 go-to resource for creators and content platforms who are looking for assuring provenance for their creations.
