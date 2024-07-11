@@ -3,7 +3,7 @@ This site is for recording the community reviews and activities of Numbers DAO. 
 ## DAO Meeting Results
 ### 2024-07-2
 * Subject ID: 8
-* Subject: Should Numbers change the CAPTCH-A acquisition rule according to the DAO Agenda Proposal(https://github.com/numbersprotocol/community-support/issues/370)? 
+* Subject: Should Numbers change the CAPTCH-A acquisition rule according to the [DAO Agenda Proposal](https://github.com/numbersprotocol/community-support/issues/370)? 
 * Results:
   - Agree: 40 (100%)
   - Disagree: 0 (0%)
