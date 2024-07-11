@@ -1,6 +1,17 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2024-07-2
+* Subject ID: 8
+* Subject: Should Numbers change the CAPTCH-A acquisition rule according to the DAO Agenda Proposal(https://github.com/numbersprotocol/community-support/issues/370)? 
+* Results:
+  - Agree: 40 (100%)
+  - Disagree: 0 (0%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0xE2B19800e39d4B1C0D2308fF206f28FE90e49F85/transactions#address-tabs)
+  - [Disagree](https://mainnet.num.network/address/0x47996446d7A377f755625eDee8Cb45058CC61a8f/transactions#address-tabs)
+* Summary: [The 8th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/373)
+
 ### 2024-04-23
 * Subject ID: 7
 * Subject: Should Numbers open for controversial archive proposals from the community, and set grants for it?
