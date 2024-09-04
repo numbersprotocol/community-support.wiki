@@ -3,10 +3,10 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 ## Overview
 
 * Maximum supply: 1,000,000,000
-* Circulating supply (updated on 5 Aug 2024): 661,653,109
-* Total supply(updated on 5 Aug 2024): 671,716,093
+* Circulating supply (updated on 4 Sep 2024): 676,474,220
+* Total supply(updated on 4 Sep 2024): 686,537,204
   * [Etherscan](https://etherscan.io/token/0x3496B523e5C00a4b4150D6721320CdDb234c3079) : 236,724,507
-  * [Numbers Mainnet](https://mainnet.num.network/) : 434,991,586
+  * [Numbers Mainnet](https://mainnet.num.network/) : 449,812,697
 * Market Cap
   * [Market Cap = Current Price * Circulating Supply](https://support.coinmarketcap.com/hc/en-us/articles/360043836811-Market-Capitalization-Cryptoasset-Aggregate-)
   * Because token price is dynamic, you need to do a simple calculation to get the market cap at the moment.
