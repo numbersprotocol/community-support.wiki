@@ -1,4 +1,62 @@
 # Community Review Recap
+## #10 Pre-discussion: 9th NumbersDAO voting topic community review
+
+| **# of Comments** | 3 |
+| :--------  | :------------ |
+| **# of Participants** | 3 |
+
+### Topics Covered:
+* **The 2024 Open Call Initiative**  
+
+The 2024 Open Call is one of Numbers Protocol’s major strategies and an inclusive competition that provides a platform for creators to showcase their work in two distinct categories: **Creativity** and **News Media / Journalism**. This initiative focuses on promoting content authenticity and integrity in an era where AI-generated content has created challenges related to copyright and misinformation.
+
+The review highlighted the opportunities for creators to leverage content verification to build trust with their audiences. Through the initiative, we aim to provide a platform for creators to showcase their authentic, verified content, driving engagement and innovation while addressing the complexities of the AI era.
+
+
+### Highlighted view from the community
+“🎉 Excited to Share My Thoughts on the 2024 Open Call Initiative 🎉
+First off, huge kudos to Numbers Protocol for launching such a timely initiative! With AI content on the rise, this focus on authenticity is spot-on and super important for creators.
+Just a couple of thoughts:
+- Categories & Flexibility: Loving the split between Creativity and News Media, but maybe some creators blend both? Could be cool to have some flexibility for those who mix storytelling with real-world events.
+- Global Reach: It'd be awesome to see this promoted in areas where content authenticity is critical. Maybe partner with local media or creative groups to spread the word?
+- Boosting Participation: Any plans for tiered rewards or extra incentives to encourage more amateur creators to jump in? Their input could really add to the mix.
+Super excited to see how this plays out! 🚀” - [daredevil8871](https://github.com/daredevil8871)
+
+“Great job from the Numbers team on the quest to achieve digital media authenticity, this is already evident with Numbers role in the Taiwan elections.
+Personally, I would love to see Numbers reach expand to the African region, looking forward to more wins.” - [Confijoe](https://github.com/Confijoe)
+
+
+### Response from Numbers Protocol
+We are grateful for the community’s thoughtful feedback and enthusiasm for the 2024 Open Call initiative. Based on the suggestions and comments, we are pleased to provide the following responses
+
+* Regarding flexibility in categories
+
+While we stated that entries are based on specific categories, we are open to welcoming creators who want to blend creativity and journalism! The key point to remember is that the same work cannot be submitted for both categories. If participants wish to apply to both categories, they need to submit different works for each one.
+
+
+* Regarding old CAPTCH-A owners
+
+Most of the CAPTCH-A owners get their CAPTCH-A through staking and whitelisting, we believe the old CAPTCH-A owners would not feel left out having more Numbers DAO member joining in the governance process.
+
+
+* Regarding concerns on global reach and plan to expand to some regions
+
+The initiative will be open to participants globally, but as stated previously, we will collaborate with professional institutions and organizations. This approach will help us effectively promote the initiative in key regions, especially where content authenticity is critical. By partnering with these experts, we aim to extend our reach, encourage diverse participation, and hope that creators from different parts of the world are represented.
+
+* Regarding extra incentives to encourage amateur creators
+
+We understand that attracting attention from creators worldwide requires offering meaningful incentives to reward their contributions. Rest assured, this is something we are fully committed to, and the specifics of these incentives are currently under discussion.
+
+
+Following the community review, the team has made adjustments to the voting topic as below.
+
+* Subject: Do you approve the plan to execute the 2024 Open Call initiative, including the Creativity and News Media categories, as proposed?
+* Agree: Approve, moving forward with the initiative as planned.
+* Disagree: Do not approve, and delay execution for further review.
+
+The 9th meeting and voting session of the Numbers DAO is scheduled to take place from October 15th to October 17th, 2024.
+
+
 ## #9 Pre-discussion: 8th NumbersDAO voting topic community review
 
 | **# of Comments** | 36 |
