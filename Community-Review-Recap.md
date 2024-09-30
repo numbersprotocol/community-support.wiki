@@ -50,7 +50,7 @@ We understand that attracting attention from creators worldwide requires offerin
 
 Following the community review, the team has made adjustments to the voting topic as below.
 
-* Subject: Do you approve the plan to execute the 2024 Open Call initiative, including the Creativity and News Media categories, as proposed?
+* Subject: Do you approve the plan to execute the 2024 Open Call initiative as proposed?
 * Agree: Approve, moving forward with the initiative as planned.
 * Disagree: Do not approve, and delay execution for further review.
 
