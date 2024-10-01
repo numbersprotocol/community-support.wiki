@@ -25,6 +25,36 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 
 After NUM went live, Numbers team will keep sharing how the supply of NUM tokens is allocated.
 
+### 2024-10-01
+
+* Event: 2409 unlock
+* Distribution Capture:
+    1. [`bafybeiemoduiiudzhypyzpppnioees75df62qozjtrblneqwm2rrsdeazm`](https://verify.numbersprotocol.io/asset-profile/bafybeiemoduiiudzhypyzpppnioees75df62qozjtrblneqwm2rrsdeazm), mainnet
+    2. [`bafybeiffdyjdybqpccxt2niqonagle7jsveui3hr7wejzxyx4t2hjyfmtm`](https://verify.numbersprotocol.io/asset-profile/bafybeiffdyjdybqpccxt2niqonagle7jsveui3hr7wejzxyx4t2hjyfmtm), Ethereum
+
+* Minting transactions:
+
+   | Transaction | Minted tokens|
+   |--|--:|
+   | [`0x512de0f33129def63be45dc1f9f89b1c9fc8c5b306804f3924a51bf35560a595`](https://mainnet.num.network/tx/0x512de0f33129def63be45dc1f9f89b1c9fc8c5b306804f3924a51bf35560a595) | 14,821,111 |
+   | Total | 14,821,111 |
+* Distribution
+
+    | Lot | Percentage to Lot Supply| Tokens | Note |
+    |--|--:|--:|--|
+    | Private Sale | 0% | 0 | Vesting: 4.29% monthly over 21 months |
+    | Public Sale  | 0% | 0 | Vesting: 20% quarterly |
+    | Pre-Listing Partners and Consultants | 0% | 0 | Vesting: 22.5% on month 7, 13, 16, 19 |
+    | Liquidity | 0% | 0 | Vesting: 5.2% monthly for the second year |
+    | User Reward and Staking | 2.0% | 5,400,000 | Vesting: 2% monthly starting from the second year until all tokens are distributed |
+    | Ecosystem | 2.0% | 4,560,000 | Vesting: 2.0% monthly, preserved for future collaboration with other projects |
+    | Marketing | 0% | 0 | Vesting: 7.5% monthly, to KOLs and influencers who help promote the project |
+    | Team and Advisors | 2.78% | 4,861,111 | Vesting: 1-year cliff after TGE or 3-month cliff after network launch (the shorter) |
+
+    Note: Percentage to Lot Supply = (tokens in this distribution / total supply of this lot) * 100%. Take private sale for example, the percentage to lot supply is (17,512,500 / 175,125,000) * 100% = 10%
+
+* Update Responsible: Bofu Chen, bofu AT numbersprotocol DOT io
+
 ### 2024-09-02
 
 * Event: 2408 unlock
