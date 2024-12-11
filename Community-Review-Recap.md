@@ -1,4 +1,45 @@
 # Community Review Recap
+## #11 Pre-discussion: 10th NumbersDAO voting topic community review
+
+| **# of Comments** | 2 |
+| :--------  | :------------ |
+| **# of Participants** | 2 |
+
+### Topics Covered:
+* **Supporting Numbers Protocol on an EVM-Compatible L2 Blockchain**  
+
+The community review focused on the proposal to expand Numbers Protocol’s support to an EVM-compatible Layer 2 (L2) blockchain, aiming to enhance scalability, reduce transaction costs, and increase accessibility. This initiative would leverage the advantages of popular L2 blockchains while fostering broader adoption of Numbers Protocol’s services. The candidates under consideration were Arbitrum, Optimism, and Base, each offering unique benefits such as high scalability, strong developer ecosystems, and seamless onboarding for new users.
+
+Key discussion points included the strategic benefits of L2 expansion, potential use cases such as commit operations and NFT minting, and opportunities for community involvement to select the best L2 option for Numbers Protocol.
+
+
+### Highlighted view from the community
+“Use cases will be increased, potential community engagement too! Wide-spread utility, let's go! I say yes!” - [Yearner1](https://github.com/Yearner1)
+
+“I think Base is the best first choice for expansion. Fastest growing L2 with the most active users, cleanest connection between Web2 and Web3 onboarding of new users because of Coinbase and wallet UX improvements. It’s also quickly becoming the main competitor to Solana for AI projects with Virtuals and others migrating to Base, like Imgnai.” - [Anomico](https://github.com/Anomico)
+
+### Response from Numbers Protocol
+We appreciate the valuable insights shared by the community during this review. Here are some responses to the feedback provided:
+
+* Regarding the choice of Base as a first candidate for L2 expansion
+
+Base is indeed a strong contender due to its rapid growth, integration with Coinbase, and focus on seamless user onboarding. We will take this into serious consideration as we evaluate technical feasibility and strategic alignment for Numbers Protocol.
+
+
+* Regarding increased use cases and utility for community engagement
+
+We agree that supporting an L2 blockchain will create new opportunities for users and builders in our ecosystem. This includes faster commit actions, more accessible NFT minting, and broader adoption of Numbers Protocol tools.
+
+
+Based on the community feedback, the topic for the upcoming DAO vote has been refined as follows:
+
+* Subject: Do you approve the plan to expand Numbers Protocol’s support to the Base network as proposed?
+* Agree: Approve the plan and move forward with the support expansion to Base.
+* Disagree: Do not approve, and delay execution for further review.
+
+The 10th NumbersDAO meeting and voting session is scheduled to take place from January 14th to January 16th.
+Thank you to all participants for your engagement and contributions to this important discussion.
+
 ## #10 Pre-discussion: 9th NumbersDAO voting topic community review
 
 | **# of Comments** | 3 |
@@ -32,11 +73,6 @@ We are grateful for the community’s thoughtful feedback and enthusiasm for the
 * Regarding flexibility in categories
 
 While we stated that entries are based on specific categories, we are open to welcoming creators who want to blend creativity and journalism! The key point to remember is that the same work cannot be submitted for both categories. If participants wish to apply to both categories, they need to submit different works for each one.
-
-
-* Regarding old CAPTCH-A owners
-
-Most of the CAPTCH-A owners get their CAPTCH-A through staking and whitelisting, we believe the old CAPTCH-A owners would not feel left out having more Numbers DAO member joining in the governance process.
 
 
 * Regarding concerns on global reach and plan to expand to some regions
