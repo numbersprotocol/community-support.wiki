@@ -1,6 +1,17 @@
 This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
 
 ## DAO Meeting Results
+### 2025-1-14
+* Subject ID: 10
+* Subject: Do you approve the plan to expand Numbers Protocol’s support to the Base network as proposed? [DAO Agenda Proposal](https://github.com/numbersprotocol/community-support/issues/378)? 
+* Results:
+  - Agree: 37 (88.1%)
+  - Disagree: 5 (11.9%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0x21f7aa15b067cC48EED80CF59ffA10f958338334)
+  - [Disagree](https://mainnet.num.network/address/0xa4Eb2af800c844F698e7b4fbCE4369098e9A1804)
+* Summary: [The 10th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/379)
+
 ### 2024-10-15
 * Subject ID: 9
 * Subject: Should Numbers execute the 2024 Open Call initiative as proposed? [DAO Agenda Proposal](https://github.com/numbersprotocol/community-support/issues/375)? 
