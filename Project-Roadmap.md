@@ -17,7 +17,7 @@ This rebrand will emphasize the following key points:
 * Integrate insights from leading industry standards and reports (e.g., NIST AI 100-4) to align closely with global best practices.
 
 
-**2. Numbers Protocol website as the central hub for builders**
+**2. Numbers Protocol Website as the Central Hub for Builders**
 
 The rebrand initiative will span 16 weeks and cover multiple strategic phases, with a significant focus on making the Numbers Protocol website the central hub for builders, holders, and everyone interested and looking to be involved with Numbers Protocol:
 * Conduct initial market research, strategy formulation, and competitor analysis.
