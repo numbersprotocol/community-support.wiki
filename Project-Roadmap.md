@@ -4,7 +4,8 @@ Starting from 2024, since our network and products have transitioned to the scal
 
 ## 2025
 ### Yearly Goal: Strengthen market leadership as the premier digital provenance and data marketplace infrastructure, empowering the AI and creator economy.
-2025 S1 Goals
+
+### 2025 S1 Goals
 
 **1. Comprehensive Rebrand Initiative**
 
