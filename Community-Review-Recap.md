@@ -1,4 +1,45 @@
 # Community Review Recap
+## #12 Pre-discussion: 11th NumbersDAO voting topic community review
+
+| **# of Comments** | 2 |
+| :--------  | :------------ |
+| **# of Participants** | 2 |
+
+### Topics Covered:
+* **Community Validators via NUM Staking**  
+
+The community review addressed the implementation of community validators via NUM staking, marking an important advancement toward decentralization and enhanced network security. This follows the DAO’s previous decision to move toward a permissionless Proof-of-Stake (PoS) model with delegation, empowering NUM holders to actively participate in network validation.
+
+Key discussions included defining validator requirements, addressing technical complexities, and emphasizing the necessity of robust slashing mechanisms to mitigate potential malicious activities and validator downtime.
+
+
+### Highlighted view from the community
+"Exciting proposal! Implementing community validators via NUM staking is a huge step towards decentralization and security. How will the slashing mechanism work in case of malicious activity or downtime? Are there any plans for a testnet to trial these features?" - [Westpaiid](https://github.com/Westpaiid)
+
+"This is a huge step forward for decentralization and community empowerment! Enabling NUM staking for validation strengthens the network’s security, encourages long-term participation, and aligns incentives for everyone involved. Excited to see how this unfolds—let’s build a stronger, more decentralized Numbers Protocol together." [Swisssmart](https://github.com/Swisssmart)
+
+### Response from Numbers Protocol
+We appreciate the valuable insights shared by the community. Our responses to key feedback points are as follows:
+
+* Regarding Slashing Mechanism and Validator Reliability
+
+Establishing a robust slashing mechanism is essential for ensuring network integrity. Validators involved in malicious activities or significant downtime will be penalized accordingly. Detailed conditions and penalties will be clearly outlined to all participants.
+
+* Regarding Testnet Plans:
+
+A dedicated test will be launched prior the change to thoroughly trial NUM staking and validator mechanisms. Numbers Mainnet already have a testnet to support this purpose.
+
+
+Based on the community feedback, the topic for the upcoming DAO vote has been refined as follows:
+
+* Subject: Do you approve the implementation plan for community validators via NUM staking as proposed?
+* Agree: Approve the implementation of community validators via NUM staking.
+* Disagree: Do not approve; further review and adjustments required.
+
+The 11th NumbersDAO meeting and voting session is scheduled to take place from April 22nd to April 24th.
+Thank you to all participants for your engagement and contributions to this important discussion.
+
+
 ## #11 Pre-discussion: 10th NumbersDAO voting topic community review
 
 | **# of Comments** | 2 |
