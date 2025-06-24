@@ -1,6 +1,17 @@
-This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our GitBook site](https://docs.numbersprotocol.io/introduction/numbers-dao).
+This site is for recording the community reviews and activities of Numbers DAO. For more introduction such as DAO policy, rules or how to become a member of Numbers DAO, please visit [our site](https://docs.numbersprotocol.io/introduction/numbersdao/).
 
 ## DAO Meeting Results
+### 2025-4-24
+* Subject ID: 11
+* Subject: Do you approve the implementation plan for community validators via NUM staking as proposed? [DAO Agenda Proposal](https://github.com/numbersprotocol/community-support/issues/380)? 
+* Results:
+  - Agree: 34 (87.1%)
+  - Disagree: 5 (12.9%)
+* Transactions:
+  - [Agree](https://mainnet.num.network/address/0x551Fa6ED96cf95ED8ec7Cc531cAcfF4473051EC7)
+  - [Disagree](https://mainnet.num.network/address/0xD2e0e1D5338Aa4ad4265e28334C251543dF1cdde)
+* Summary: [The 11th Numbers DAO Meeting/Voting Result](https://github.com/numbersprotocol/community-support/issues/382)
+
 ### 2025-1-14
 * Subject ID: 10
 * Subject: Do you approve the plan to expand Numbers Protocol’s support to the Base network as proposed? [DAO Agenda Proposal](https://github.com/numbersprotocol/community-support/issues/378)? 
