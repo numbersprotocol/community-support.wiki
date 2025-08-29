@@ -36,7 +36,7 @@ After NUM went live, Numbers team will keep sharing how the supply of NUM tokens
 
    | Transaction | Minted tokens|
    |--|--:|
-   | [`0xad9ba9e22086049f25c9366832fa742d7737fd44a3d09288f21e2bae0258a774`](https://mainnet.num.network/tx/0xad9ba9e22086049f25c9366832fa742d7737fd44a3d09288f21e2bae0258a774) | 14,821,111 |
+   | [`0xad9ba9e22086049f25c9366832fa742d7737fd44a3d09288f21e2bae0258a774`](https://mainnet.num.network/tx/0xad9ba9e22086049f25c9366832fa742d7737fd44a3d09288f21e2bae0258a774) | 14,126,670 |
    | Total | 14,126,670 |
 * Distribution
 
