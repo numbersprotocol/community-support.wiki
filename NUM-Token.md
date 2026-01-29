@@ -3,8 +3,8 @@ This Wiki is mainly for providing **information and instructions for the NUM com
 ## Overview
 
 * Maximum supply: 1,000,000,000
-* Circulating supply (updated on 29 Jan 2025): 867,432,333
-* Total supply(updated on 29 Jan 2025): 877,495,317
+* Circulating supply (updated on 29 Jan 2026): 867,432,333
+* Total supply(updated on 29 Jan 2026): 877,495,317
   * [Etherscan](https://etherscan.io/token/0x3496B523e5C00a4b4150D6721320CdDb234c3079) : 236,724,507
   * [Numbers Mainnet](https://mainnet.num.network/) : 640,770,810
 * Market Cap
